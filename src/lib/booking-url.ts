@@ -32,6 +32,8 @@ export const ROUTE_SEGMENTS: ReadonlySet<string> = new Set([
   'dpa',
   'cookies',
   'legal',
+  'about',
+  'for',
   // Generated social images
   'opengraph-image',
   'twitter-image',

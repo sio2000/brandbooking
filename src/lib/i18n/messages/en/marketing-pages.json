@@ -1,0 +1,219 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Hournook",
+    "industries": "Who it’s for",
+    "breadcrumb": "Breadcrumb"
+  },
+  "about": {
+    "meta": {
+      "title": "About Hournook, a product of DevTaskHub",
+      "description": "Hournook is online booking software made and run by DevTaskHub, a software development company in Thessaloniki, Greece. What the product does and how to reach us."
+    },
+    "kicker": "About",
+    "title": "Who makes Hournook",
+    "intro": "Hournook is online booking software for businesses that work by appointment. It is a product of DevTaskHub, a software development company based in Thessaloniki, Greece, which builds, hosts and supports it.",
+    "product": {
+      "title": "What Hournook does",
+      "text": "A business gets its own booking page with its services, prices and free times. Clients book on their phone without an app or an account, and the appointment goes straight into the business’s calendar. Hournook sends the confirmation email and reminders 24 hours and 2 hours before. Clients can move or cancel within the limits the business sets. The team shares one calendar, and the owner sees reports and can export clients and appointments at any time. It costs {price} a month with a {days}-day free trial and no card up front."
+    },
+    "company": {
+      "title": "The company behind it",
+      "text": "DevTaskHub is a software development company. It builds websites and applications for other businesses and also makes its own products, Hournook among them. The company details required by law are in the <link>legal notice</link>."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "Questions about Hournook go to <mail>{email}</mail>. We answer in English or Greek within two business days."
+    },
+    "social": {
+      "title": "DevTaskHub online",
+      "website": "Website",
+      "instagram": "Instagram",
+      "tiktok": "TikTok"
+    }
+  },
+  "industry": {
+    "kicker": "Who it’s for",
+    "cta": "Create your booking page",
+    "pricing": "See pricing",
+    "how": "How Hournook helps",
+    "faq": "Questions",
+    "others": "Hournook for other businesses"
+  },
+  "industries": {
+    "hair-salons": {
+      "name": "Hair salons",
+      "meta": {
+        "title": "Online booking software for hair salons",
+        "description": "A booking page for your hair salon: clients pick a service, a stylist and a free time, and get email reminders. {price}/month, {days}-day free trial."
+      },
+      "title": "Online booking for hair salons",
+      "intro": "Hournook gives a hair salon its own booking page. Clients choose a service such as a cut or colour, pick a stylist if they want one, and book a time that is really free. The booking appears in the salon calendar and Hournook sends the confirmation and reminder emails.",
+      "s1": {
+        "title": "Every service with its own length",
+        "text": "A colour takes longer than a blow dry. Each service has its own length and price, plus optional time before or after it for preparation or cleaning, so the free times clients see already leave room."
+      },
+      "s2": {
+        "title": "Each stylist with their own hours",
+        "text": "Add your team and set which services each person does and when they work. Clients can book a specific stylist or anyone free, and everyone’s appointments sit side by side in one calendar."
+      },
+      "s3": {
+        "title": "Fewer empty chairs",
+        "text": "Reminders go out 24 hours and 2 hours before the appointment. Clients who cannot come can move or cancel from the link in their email, within the notice you set, so the slot opens for someone else."
+      },
+      "q1": {
+        "q": "Can clients book a specific stylist at a hair salon on Hournook?",
+        "a": "Yes. Clients can choose a stylist or let Hournook show times for anyone on the team who does that service. Each stylist has their own working hours and services."
+      },
+      "q2": {
+        "q": "Can clients pay for a salon appointment online with Hournook?",
+        "a": "Hournook does not take online payments at the moment. Clients pay at the salon as usual, and the price of each service is shown on the booking page."
+      }
+    },
+    "barbershops": {
+      "name": "Barbershops",
+      "meta": {
+        "title": "Online booking software for barbershops",
+        "description": "Let clients book haircuts and beard trims with their barber from one link. Email reminders, one shared calendar, {price}/month with a {days}-day free trial."
+      },
+      "title": "Online booking for barbershops",
+      "intro": "Hournook lets a barbershop take bookings through one link instead of calls and messages. Clients pick a cut, a beard trim or both, choose a barber and a free time, and the appointment appears in the shop calendar with an email confirmation sent for you.",
+      "s1": {
+        "title": "Short services, tight schedule",
+        "text": "Set a length for each service, from a quick beard trim to a cut and beard together. Hournook only offers times that fit around existing bookings, breaks and days off, so two clients never get the same slot."
+      },
+      "s2": {
+        "title": "One link everywhere",
+        "text": "Put your booking link in your Instagram bio, on your Google profile, in WhatsApp or on a printed QR code at the counter. Regulars book their next cut in a few taps, day or night."
+      },
+      "s3": {
+        "title": "Every barber in one calendar",
+        "text": "Each barber has their own hours and services. The owner sees the whole shop in one calendar, and reports show bookings, no shows and the busiest days."
+      },
+      "q1": {
+        "q": "Do barbershop clients need an app to book on Hournook?",
+        "a": "No app or account is needed. Clients open the booking link in their browser, choose a service, a barber and a time, and enter their name, email and phone."
+      },
+      "q2": {
+        "q": "Can a barbershop still take walk ins when it uses Hournook?",
+        "a": "Yes. Hournook only manages the appointments that are booked. You can block time in your calendar or add an appointment yourself for a client who walks in."
+      }
+    },
+    "nail-and-beauty-studios": {
+      "name": "Nail and beauty studios",
+      "meta": {
+        "title": "Online booking software for nail and beauty studios",
+        "description": "A booking page for manicures, pedicures, lashes, brows and facials. Clients book free times, get email reminders and can reschedule. {price}/month."
+      },
+      "title": "Online booking for nail and beauty studios",
+      "intro": "Hournook gives nail and beauty studios a booking page where clients choose a treatment such as a gel manicure, a lash lift or a facial and book a free time. The studio gets the booking in its calendar, and Hournook emails the client a confirmation and reminders.",
+      "s1": {
+        "title": "Treatments grouped the way you sell them",
+        "text": "Group services into categories like nails, lashes and brows or facials, each with its own length and price. When you sign up, Hournook suggests typical services for your type of business, and you can change all of them."
+      },
+      "s2": {
+        "title": "Time to clean up between clients",
+        "text": "Add a few minutes before or after a treatment. Hournook keeps that time free, so the next client is not booked into the minutes you need to prepare your station."
+      },
+      "s3": {
+        "title": "Know your clients",
+        "text": "Every booking builds your client list with contact details and visit history. Add private notes, for example about allergies or preferred shapes, that only your team sees."
+      },
+      "q1": {
+        "q": "Can a nail studio stop clients booking at the last minute on Hournook?",
+        "a": "Yes. You set the minimum notice for a booking, for example two hours, and how far ahead clients may book. You also decide until when clients may cancel or move an appointment themselves."
+      },
+      "q2": {
+        "q": "Can a beauty studio add the Hournook booking page to its own website?",
+        "a": "Yes. Besides sharing the link, you can add the booking widget to an existing website, so clients book without leaving it."
+      }
+    },
+    "clinics": {
+      "name": "Clinics and medical practices",
+      "meta": {
+        "title": "Online appointment booking for clinics and practices",
+        "description": "Let patients book consultations online at the times your doctors are free. Email confirmations and reminders, GDPR data processing agreement included. {price}/month."
+      },
+      "title": "Online appointment booking for clinics",
+      "intro": "Hournook lets clinics, medical practices and dental offices take appointment requests online. Patients choose a type of visit, such as a first consultation or a follow up, and a time when a doctor is free. The appointment goes into the practice calendar and the patient gets an email confirmation.",
+      "s1": {
+        "title": "Each doctor’s schedule respected",
+        "text": "Set working hours, breaks and days off for each doctor, and the visit types each one offers. Patients only see times that are really free, so the front desk does not have to untangle double bookings."
+      },
+      "s2": {
+        "title": "Fewer missed appointments",
+        "text": "Patients receive reminders 24 hours and 2 hours before their visit. If they cannot come, the link in the email lets them move or cancel within the notice you choose, and the time becomes free again."
+      },
+      "s3": {
+        "title": "Data handled with care",
+        "text": "Every business on Hournook is kept separate, connections are encrypted and a GDPR data processing agreement comes with every account. Hournook is a booking tool, not a medical record system, so it does not ask patients for health information."
+      },
+      "q1": {
+        "q": "Is Hournook suitable for medical appointment booking under GDPR?",
+        "a": "Hournook includes a GDPR data processing agreement with every account and only collects the details needed for a booking: name, email and phone. It is not built to store medical records, so keep clinical information in your medical system."
+      },
+      "q2": {
+        "q": "Can patients book with a specific doctor on Hournook?",
+        "a": "Yes. Each doctor has their own hours and visit types, and patients can choose a doctor or the first free time with anyone who offers that visit."
+      }
+    },
+    "physiotherapists": {
+      "name": "Physiotherapists",
+      "meta": {
+        "title": "Online booking software for physiotherapists",
+        "description": "Let patients book assessments and follow up sessions online, with reminders that cut no shows. One calendar for the team. {price}/month, {days}-day free trial."
+      },
+      "title": "Online booking for physiotherapists",
+      "intro": "Hournook gives a physiotherapy practice a booking page for assessments and treatment sessions. Patients book a free time on their phone, the session goes into the practice calendar, and Hournook sends the confirmation and reminder emails so the therapist can focus on treatment.",
+      "s1": {
+        "title": "Sessions of different lengths",
+        "text": "An initial assessment usually takes longer than a follow up. Give each type of session its own length and price, and add time after it for notes, so the schedule stays realistic."
+      },
+      "s2": {
+        "title": "Patients book their next session",
+        "text": "Patients who come back often can book their next session from the same link whenever it suits them, instead of calling during treatment hours."
+      },
+      "s3": {
+        "title": "See how the week looks",
+        "text": "Reports show how many sessions were booked, how many patients did not show up and which days are busiest, so you can plan hours and staff."
+      },
+      "q1": {
+        "q": "Can a physiotherapy practice with several therapists use Hournook?",
+        "a": "Yes. One plan covers the whole team. Each therapist has their own hours and session types, and all appointments appear in one shared calendar."
+      },
+      "q2": {
+        "q": "Does Hournook send appointment reminders to physiotherapy patients?",
+        "a": "Yes. Hournook emails a confirmation right after booking and reminders 24 hours and 2 hours before the session."
+      }
+    },
+    "personal-trainers": {
+      "name": "Personal trainers and studios",
+      "meta": {
+        "title": "Online booking software for personal trainers",
+        "description": "A booking page for personal training, assessments and duo sessions. Clients book free slots and get reminders. One plan for the whole studio, {price}/month."
+      },
+      "title": "Online booking for personal trainers and studios",
+      "intro": "Hournook lets personal trainers and small training studios take session bookings through one link. Clients choose a session type, such as personal training or a fitness assessment, and a free time. The session goes into the trainer’s calendar and the client gets a confirmation email.",
+      "s1": {
+        "title": "Your hours, your rules",
+        "text": "Set the hours you train, your breaks and days off, how much notice you need and how far ahead clients may book. Hournook only shows the times that fit."
+      },
+      "s2": {
+        "title": "A studio with several trainers",
+        "text": "Each trainer has their own schedule and session types. Clients can book a favourite trainer, and the studio sees every session in one calendar."
+      },
+      "s3": {
+        "title": "Fewer messages, fewer no shows",
+        "text": "Clients book, move and cancel from their phone within your rules, and reminders go out before every session. You spend less time answering messages between workouts."
+      },
+      "q1": {
+        "q": "Can a personal trainer share a Hournook booking link on Instagram?",
+        "a": "Yes. Your booking page has one link that you can put in your Instagram bio, send on WhatsApp or print as a QR code for the gym."
+      },
+      "q2": {
+        "q": "Does Hournook charge personal trainers per booking?",
+        "a": "No. The plan costs {price} a month and includes unlimited bookings, the whole team and every feature. Hournook never takes a share of what you charge."
+      }
+    }
+  }
+}

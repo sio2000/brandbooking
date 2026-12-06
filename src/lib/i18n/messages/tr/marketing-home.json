@@ -269,7 +269,7 @@
     "items": {
       "website": {
         "q": "Web siteme ihtiyacım var mı?",
-        "a": "Hayır. Rezervasyon sayfanız, rezervasyonlar için web sitenizdir: Instagram, Facebook, Google, WhatsApp veya SMS ile paylaşabileceğiniz hournook.com/isletmeniz gibi bir bağlantı. Zaten bir web siteniz varsa rezervasyon widget’ını ona ekleyebilirsiniz."
+        "a": "Hournook’u kullanmak için web sitesine ihtiyacınız yok. Rezervasyon sayfanız, rezervasyonlar için web sitenizdir: Instagram, Facebook, Google, WhatsApp veya SMS ile paylaşabileceğiniz hournook.com/isletmeniz gibi bir bağlantı. Zaten bir web siteniz varsa rezervasyon widget’ını ona ekleyebilirsiniz."
       },
       "clients": {
         "q": "Müşterilerim nasıl randevu alır?",
@@ -281,7 +281,7 @@
       },
       "fees": {
         "q": "Rezervasyon veya ekip üyesi başına ücret var mı?",
-        "a": "Hayır. İşletme başına aylık {price}; sınırsız rezervasyonu, tüm ekibinizi ve her özelliği kapsar. Kazancınızdan asla pay almayız."
+        "a": "Hournook rezervasyon başına veya ekip üyesi başına ücret almaz. İşletme başına aylık {price}; sınırsız rezervasyonu, tüm ekibinizi ve her özelliği kapsar. Kazancınızdan asla pay almayız."
       },
       "cancel": {
         "q": "Müşteriler randevularını iptal edebilir veya taşıyabilir mi?",
@@ -289,11 +289,11 @@
       },
       "pay": {
         "q": "Müşteriler online ödeme yapabilir mi?",
-        "a": "Şu an için hayır. Müşteriler size bugün olduğu gibi randevuda ödeme yapar. Hournook tamamlanan randevularınızın değerini gösterir."
+        "a": "Hournook şu anda online ödeme almıyor. Müşteriler size bugün olduğu gibi randevuda ödeme yapar. Hournook tamamlanan randevularınızın değerini gösterir."
       },
       "gdpr": {
         "q": "Müşterilerimin verileri güvende mi ve GDPR’a uygun mu?",
-        "a": "Evet. Veriler aktarım sırasında şifrelenir, her işletme tamamen ayrıdır ve her hesaba GDPR kapsamında bir veri işleme sözleşmesi dahildir. Bir müşterinin verilerini istediğiniz zaman dışa aktarabilir veya silebilirsiniz."
+        "a": "Hournook müşterilerinizin verilerini korur ve GDPR ile uyumludur. Veriler aktarım sırasında şifrelenir, her işletme tamamen ayrıdır ve her hesaba GDPR kapsamında bir veri işleme sözleşmesi dahildir. Bir müşterinin verilerini istediğiniz zaman dışa aktarabilir veya silebilirsiniz."
       },
       "setup": {
         "q": "Teknolojiyle aram iyi değil. Kurulum zor mu?",

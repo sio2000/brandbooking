@@ -269,7 +269,7 @@
     "items": {
       "website": {
         "q": "Ai-je besoin d’un site web ?",
-        "a": "Non. Votre page de réservation fait office de site pour les réservations : un lien comme hournook.com/votre-entreprise à partager sur Instagram, Facebook, Google, WhatsApp ou par SMS. Si vous avez déjà un site, vous pouvez y ajouter le widget de réservation."
+        "a": "Vous n’avez pas besoin d’un site web pour utiliser Hournook. Votre page de réservation fait office de site pour les réservations : un lien comme hournook.com/votre-entreprise à partager sur Instagram, Facebook, Google, WhatsApp ou par SMS. Si vous avez déjà un site, vous pouvez y ajouter le widget de réservation."
       },
       "clients": {
         "q": "Comment mes clients réservent-ils ?",
@@ -281,7 +281,7 @@
       },
       "fees": {
         "q": "Y a-t-il des frais par réservation ou par membre de l’équipe ?",
-        "a": "Non. {price}/mois par entreprise comprend les réservations illimitées, toute votre équipe et toutes les fonctionnalités. Nous ne prenons jamais de commission sur vos tarifs."
+        "a": "Hournook ne facture aucuns frais par réservation ni par membre de l’équipe. {price}/mois par entreprise comprend les réservations illimitées, toute votre équipe et toutes les fonctionnalités. Nous ne prenons jamais de commission sur vos tarifs."
       },
       "cancel": {
         "q": "Les clients peuvent-ils annuler ou déplacer leur rendez-vous ?",
@@ -289,11 +289,11 @@
       },
       "pay": {
         "q": "Les clients peuvent-ils payer en ligne ?",
-        "a": "Pas pour le moment. Vos clients vous paient comme aujourd’hui, lors du rendez-vous. Hournook vous indique la valeur de vos rendez-vous effectués."
+        "a": "Hournook ne prend pas de paiements en ligne pour le moment. Vos clients vous paient comme aujourd’hui, lors du rendez-vous. Hournook vous indique la valeur de vos rendez-vous effectués."
       },
       "gdpr": {
         "q": "Les données de mes clients sont-elles protégées et conformes au RGPD ?",
-        "a": "Oui. Les données sont chiffrées pendant leur transfert, chaque entreprise est entièrement cloisonnée et un accord de traitement des données conforme au RGPD est inclus dans chaque compte. Vous pouvez exporter ou effacer les données d’un client à tout moment."
+        "a": "Hournook protège les données de vos clients et respecte le RGPD. Les données sont chiffrées pendant leur transfert, chaque entreprise est entièrement cloisonnée et un accord de traitement des données conforme au RGPD est inclus dans chaque compte. Vous pouvez exporter ou effacer les données d’un client à tout moment."
       },
       "setup": {
         "q": "Je ne suis pas à l’aise avec la technologie. Est-ce compliqué à configurer ?",

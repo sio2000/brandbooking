@@ -1,0 +1,219 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "Over Hournook",
+    "industries": "Voor wie",
+    "breadcrumb": "Kruimelpad"
+  },
+  "about": {
+    "meta": {
+      "title": "Over Hournook, een product van DevTaskHub",
+      "description": "Hournook is online boekingssoftware die wordt gemaakt en beheerd door DevTaskHub, een softwareontwikkelingsbedrijf in Thessaloniki, Griekenland. Wat het product doet en hoe je ons bereikt."
+    },
+    "kicker": "Over",
+    "title": "Wie maakt Hournook",
+    "intro": "Hournook is online boekingssoftware voor bedrijven die op afspraak werken. Het is een product van DevTaskHub, een softwareontwikkelingsbedrijf in Thessaloniki, Griekenland, dat het ontwikkelt, host en ondersteunt.",
+    "product": {
+      "title": "Wat Hournook doet",
+      "text": "Elk bedrijf krijgt een eigen boekingspagina met zijn diensten, prijzen en vrije tijden. Klanten boeken op hun telefoon zonder app en zonder account, en de afspraak komt direct in de agenda van het bedrijf. Hournook stuurt de bevestigingsmail en herinneringen 24 uur en 2 uur vooraf. Klanten kunnen verzetten of annuleren binnen de grenzen die het bedrijf instelt. Het team deelt één agenda, en de eigenaar ziet rapporten en kan klanten en afspraken altijd exporteren. Het kost {price} per maand, met een gratis proefperiode van {days} dagen zonder kaart."
+    },
+    "company": {
+      "title": "Het bedrijf erachter",
+      "text": "DevTaskHub is een softwareontwikkelingsbedrijf. Het bouwt websites en apps voor andere bedrijven en ontwikkelt ook eigen producten, waaronder Hournook. De wettelijk verplichte bedrijfsgegevens staan in de <link>juridische informatie</link>."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "Vragen over Hournook stuur je naar <mail>{email}</mail>. We antwoorden in het Engels of Grieks binnen twee werkdagen."
+    },
+    "social": {
+      "title": "DevTaskHub online",
+      "website": "Website",
+      "instagram": "Instagram",
+      "tiktok": "TikTok"
+    }
+  },
+  "industry": {
+    "kicker": "Voor wie",
+    "cta": "Maak je boekingspagina",
+    "pricing": "Bekijk de prijs",
+    "how": "Zo helpt Hournook",
+    "faq": "Vragen",
+    "others": "Hournook voor andere bedrijven"
+  },
+  "industries": {
+    "hair-salons": {
+      "name": "Kapsalons",
+      "meta": {
+        "title": "Online boekingssoftware voor kapsalons",
+        "description": "Een boekingspagina voor je kapsalon: klanten kiezen een behandeling, een kapper en een vrije tijd, en krijgen herinneringen per e-mail. {price}/maand, {days} dagen gratis proberen."
+      },
+      "title": "Online boeken voor kapsalons",
+      "intro": "Hournook geeft elke kapsalon een eigen boekingspagina. De klant kiest een behandeling, zoals knippen of kleuren, kiest desgewenst een kapper en boekt een tijd die echt vrij is. De afspraak verschijnt in de agenda van de salon en Hournook verstuurt de bevestiging en de herinneringen per e-mail.",
+      "s1": {
+        "title": "Elke behandeling met een eigen duur",
+        "text": "Kleuren duurt langer dan föhnen. Elke behandeling heeft een eigen duur en prijs, met eventueel tijd ervoor of erna om voor te bereiden of op te ruimen, zodat de vrije tijden die klanten zien al ruimte laten."
+      },
+      "s2": {
+        "title": "Elke kapper met eigen werktijden",
+        "text": "Voeg je team toe en stel in wie welke behandelingen doet en wanneer iemand werkt. Klanten boeken een bepaalde kapper of wie er vrij is, en alle afspraken staan naast elkaar in één agenda."
+      },
+      "s3": {
+        "title": "Minder lege stoelen",
+        "text": "Herinneringen gaan 24 uur en 2 uur voor de afspraak uit. Wie niet kan komen, verzet of annuleert via de link in de e-mail, binnen de termijn die jij instelt, en de tijd komt vrij voor iemand anders."
+      },
+      "q1": {
+        "q": "Kunnen klanten bij een kapsalon met Hournook een bepaalde kapper boeken?",
+        "a": "Ja. De klant kiest een kapper of laat Hournook de tijden tonen van iedereen in het team die die behandeling doet. Elke kapper heeft eigen werktijden en behandelingen."
+      },
+      "q2": {
+        "q": "Kunnen klanten een kappersafspraak online betalen met Hournook?",
+        "a": "Hournook neemt op dit moment geen online betalingen aan. Klanten betalen zoals altijd in de salon, en de prijs van elke behandeling staat op de boekingspagina."
+      }
+    },
+    "barbershops": {
+      "name": "Barbershops",
+      "meta": {
+        "title": "Online boekingssoftware voor barbershops",
+        "description": "Klanten boeken knippen en baard bij hun barber via één link. Herinneringen per e-mail, een gedeelde agenda, {price}/maand met {days} dagen gratis proberen."
+      },
+      "title": "Online boeken voor barbershops",
+      "intro": "Met Hournook neemt een barbershop boekingen aan via een link in plaats van via telefoon en berichten. De klant kiest knippen, baard of allebei, een barber en een vrije tijd, en de afspraak komt in de agenda van de zaak met een automatisch verstuurde bevestigingsmail.",
+      "s1": {
+        "title": "Korte behandelingen, volle agenda",
+        "text": "Stel voor elke behandeling een duur in, van een snelle baardtrim tot knippen met baard. Hournook biedt alleen tijden die passen tussen boekingen, pauzes en vrije dagen, dus twee klanten krijgen nooit dezelfde tijd."
+      },
+      "s2": {
+        "title": "Overal één link",
+        "text": "Zet je boekingslink in je Instagram bio, op je Google profiel, in WhatsApp of op een geprinte QR code bij de toonbank. Vaste klanten boeken hun volgende knipbeurt met een paar tikken, dag en nacht."
+      },
+      "s3": {
+        "title": "Alle barbers in één agenda",
+        "text": "Elke barber heeft eigen tijden en behandelingen. De eigenaar ziet de hele zaak in één agenda, en rapporten tonen boekingen, no shows en de drukste dagen."
+      },
+      "q1": {
+        "q": "Hebben klanten van een barbershop een app nodig om via Hournook te boeken?",
+        "a": "Er is geen app en geen account nodig. De klant opent de boekingslink in de browser, kiest behandeling, barber en tijd, en vult naam, e-mail en telefoon in."
+      },
+      "q2": {
+        "q": "Kan een barbershop met Hournook nog klanten zonder afspraak helpen?",
+        "a": "Ja. Hournook beheert alleen geboekte afspraken. Je kunt tijd blokkeren in de agenda of zelf een afspraak invoeren voor een klant die zonder boeking binnenloopt."
+      }
+    },
+    "nail-and-beauty-studios": {
+      "name": "Nagel en schoonheidssalons",
+      "meta": {
+        "title": "Online boekingssoftware voor nagel en schoonheidssalons",
+        "description": "Een boekingspagina voor manicure, pedicure, wimpers, wenkbrauwen en gezichtsbehandelingen. Klanten boeken vrije tijden, krijgen herinneringen en kunnen verzetten. {price}/maand."
+      },
+      "title": "Online boeken voor nagel en schoonheidssalons",
+      "intro": "Hournook geeft nagelstudio’s en schoonheidssalons een boekingspagina waar de klant een behandeling kiest, zoals een gellak manicure, een wimperlift of een gezichtsbehandeling, en een vrije tijd boekt. De salon krijgt de afspraak in de agenda en Hournook stuurt de bevestiging en herinneringen per e-mail.",
+      "s1": {
+        "title": "Behandelingen ingedeeld zoals jij ze verkoopt",
+        "text": "Deel je diensten in categorieën in, zoals nagels, wimpers en wenkbrauwen of gezicht, elk met een eigen duur en prijs. Bij het aanmelden stelt Hournook gangbare diensten voor jouw soort bedrijf voor, en die kun je allemaal aanpassen."
+      },
+      "s2": {
+        "title": "Tijd om op te ruimen tussen klanten",
+        "text": "Voeg een paar minuten toe voor of na een behandeling. Hournook houdt die tijd vrij, zodat de volgende klant niet boekt in de minuten die je nodig hebt om je plek klaar te maken."
+      },
+      "s3": {
+        "title": "Ken je klanten",
+        "text": "Elke boeking vult je klantenlijst aan met contactgegevens en bezoekgeschiedenis. Voeg privénotities toe, bijvoorbeeld over allergieën of de favoriete nagelvorm, die alleen je team ziet."
+      },
+      "q1": {
+        "q": "Kan een nagelstudio met Hournook boekingen op het laatste moment tegenhouden?",
+        "a": "Ja. Je stelt de minimale termijn voor een boeking in, bijvoorbeeld twee uur, en hoe ver vooruit klanten mogen boeken. Je bepaalt ook tot wanneer een klant zelf mag annuleren of verzetten."
+      },
+      "q2": {
+        "q": "Kan een schoonheidssalon de boekingspagina van Hournook op de eigen website zetten?",
+        "a": "Ja. Naast het delen van de link kun je de boekingswidget aan een bestaande website toevoegen, zodat klanten boeken zonder de site te verlaten."
+      }
+    },
+    "clinics": {
+      "name": "Klinieken en praktijken",
+      "meta": {
+        "title": "Online afspraken maken voor klinieken en praktijken",
+        "description": "Patiënten boeken online een afspraak op de tijden dat je artsen vrij zijn. Bevestigingen en herinneringen per e-mail, verwerkersovereenkomst volgens de AVG inbegrepen. {price}/maand."
+      },
+      "title": "Online afspraken voor klinieken",
+      "intro": "Met Hournook nemen klinieken, huisartsen en tandartspraktijken online afspraken aan. De patiënt kiest een soort consult, zoals een eerste consult of een controle, en een tijd waarop een arts vrij is. De afspraak komt in de agenda van de praktijk en de patiënt krijgt een bevestiging per e-mail.",
+      "s1": {
+        "title": "Het rooster van elke arts gerespecteerd",
+        "text": "Stel werktijden, pauzes en vrije dagen per arts in, en de soorten consult die iedere arts aanbiedt. Patiënten zien alleen tijden die echt vrij zijn, dus de balie hoeft geen dubbele boekingen op te lossen."
+      },
+      "s2": {
+        "title": "Minder gemiste afspraken",
+        "text": "Patiënten krijgen herinneringen 24 uur en 2 uur voor het consult. Kunnen ze niet komen, dan verzetten of annuleren ze via de link in de e-mail binnen de termijn die jij kiest, en de tijd komt weer vrij."
+      },
+      "s3": {
+        "title": "Zorgvuldig omgaan met gegevens",
+        "text": "Elk bedrijf is in Hournook gescheiden, verbindingen zijn versleuteld en bij elk account hoort een verwerkersovereenkomst volgens de AVG. Hournook is een boekingstool en geen medisch dossier, en vraagt patiënten daarom niet om gezondheidsgegevens."
+      },
+      "q1": {
+        "q": "Is Hournook geschikt voor medische afspraken onder de AVG?",
+        "a": "Hournook bevat bij elk account een verwerkersovereenkomst volgens de AVG en verzamelt alleen wat een boeking nodig heeft: naam, e-mail en telefoon. Het is niet gemaakt om medische dossiers op te slaan, dus klinische informatie hoort in je medische systeem."
+      },
+      "q2": {
+        "q": "Kunnen patiënten in Hournook bij een bepaalde arts boeken?",
+        "a": "Ja. Elke arts heeft eigen tijden en soorten consult, en de patiënt kiest een arts of de eerste vrije tijd bij iemand die dat consult aanbiedt."
+      }
+    },
+    "physiotherapists": {
+      "name": "Fysiotherapeuten",
+      "meta": {
+        "title": "Online boekingssoftware voor fysiotherapeuten",
+        "description": "Patiënten boeken intakes en behandelingen online, met herinneringen die no shows verminderen. Eén agenda voor het hele team. {price}/maand, {days} dagen gratis proberen."
+      },
+      "title": "Online boeken voor fysiotherapeuten",
+      "intro": "Hournook geeft een fysiotherapiepraktijk een boekingspagina voor intakes en behandelingen. De patiënt boekt een vrije tijd op de telefoon, de behandeling komt in de agenda van de praktijk en Hournook stuurt bevestiging en herinneringen per e-mail, zodat de therapeut zich op de behandeling kan richten.",
+      "s1": {
+        "title": "Behandelingen van verschillende duur",
+        "text": "Een intake duurt meestal langer dan een vervolgbehandeling. Geef elk soort behandeling een eigen duur en prijs, en voeg tijd erna toe voor verslaglegging, zodat het rooster haalbaar blijft."
+      },
+      "s2": {
+        "title": "Patiënten boeken zelf hun volgende behandeling",
+        "text": "Patiënten die vaak komen, boeken hun volgende behandeling via dezelfde link wanneer het hun uitkomt, in plaats van te bellen tijdens behandeluren."
+      },
+      "s3": {
+        "title": "Zie hoe de week loopt",
+        "text": "Rapporten tonen hoeveel behandelingen zijn geboekt, hoeveel patiënten niet kwamen en welke dagen het drukst zijn, zodat je tijden en personeel kunt plannen."
+      },
+      "q1": {
+        "q": "Kan een fysiotherapiepraktijk met meerdere therapeuten Hournook gebruiken?",
+        "a": "Ja. Eén abonnement dekt het hele team. Elke therapeut heeft eigen tijden en soorten behandeling, en alle afspraken staan in één gedeelde agenda."
+      },
+      "q2": {
+        "q": "Stuurt Hournook afspraakherinneringen naar fysiotherapiepatiënten?",
+        "a": "Ja. Hournook stuurt direct na het boeken een bevestigingsmail en herinneringen 24 uur en 2 uur voor de behandeling."
+      }
+    },
+    "personal-trainers": {
+      "name": "Personal trainers en studio’s",
+      "meta": {
+        "title": "Online boekingssoftware voor personal trainers",
+        "description": "Een boekingspagina voor personal training, conditietests en duotraining. Klanten boeken vrije tijden en krijgen herinneringen. Eén abonnement voor de hele studio, {price}/maand."
+      },
+      "title": "Online boeken voor personal trainers en studio’s",
+      "intro": "Met Hournook nemen personal trainers en kleine trainingsstudio’s boekingen aan via één link. De klant kiest een soort sessie, zoals personal training of een conditietest, en een vrije tijd. De sessie komt in de agenda van de trainer en de klant krijgt een bevestiging per e-mail.",
+      "s1": {
+        "title": "Jouw tijden, jouw regels",
+        "text": "Stel in wanneer je traint, je pauzes en vrije dagen, hoeveel voorbereidingstijd je nodig hebt en hoe ver vooruit klanten mogen boeken. Hournook toont alleen tijden die passen."
+      },
+      "s2": {
+        "title": "Een studio met meerdere trainers",
+        "text": "Elke trainer heeft een eigen rooster en eigen soorten sessies. Klanten boeken hun favoriete trainer en de studio ziet alle sessies in één agenda."
+      },
+      "s3": {
+        "title": "Minder berichten, minder no shows",
+        "text": "Klanten boeken, verzetten en annuleren op hun telefoon binnen jouw regels, en voor elke sessie gaat een herinnering uit. Je besteedt minder tijd aan berichten tussen trainingen door."
+      },
+      "q1": {
+        "q": "Kan een personal trainer de boekingslink van Hournook op Instagram delen?",
+        "a": "Ja. Je boekingspagina heeft één link die je in je Instagram bio zet, via WhatsApp stuurt of als QR code print voor de sportschool."
+      },
+      "q2": {
+        "q": "Rekent Hournook personal trainers kosten per boeking?",
+        "a": "Nee. Het abonnement kost {price} per maand en bevat onbeperkt boekingen, het hele team en alle functies. Hournook neemt nooit een deel van wat jij rekent."
+      }
+    }
+  }
+}

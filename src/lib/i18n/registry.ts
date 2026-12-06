@@ -29,6 +29,7 @@ import type legalShared from './messages/en/legal-shared.json'
 import type legalTerms from './messages/en/legal-terms.json'
 import type manage from './messages/en/manage.json'
 import type marketingHome from './messages/en/marketing-home.json'
+import type marketingPages from './messages/en/marketing-pages.json'
 import type marketingPricing from './messages/en/marketing-pricing.json'
 import type marketingShell from './messages/en/marketing-shell.json'
 import type marketingSupport from './messages/en/marketing-support.json'
@@ -65,6 +66,7 @@ export type Catalogues = {
   'legal-terms': typeof legalTerms
   'manage': typeof manage
   'marketing-home': typeof marketingHome
+  'marketing-pages': typeof marketingPages
   'marketing-pricing': typeof marketingPricing
   'marketing-shell': typeof marketingShell
   'marketing-support': typeof marketingSupport
@@ -74,7 +76,7 @@ export type Catalogues = {
 }
 export type Namespace = keyof Catalogues
 
-export const NAMESPACES = ["app-analytics","app-appointments","app-availability","app-billing","app-booking-page","app-calendar","app-customers","app-home","app-services","app-settings","app-shell","app-staff","auth","booking","common","email","email-account","email-billing","email-booking","errors","legal-cookies","legal-dpa","legal-notice","legal-privacy","legal-shared","legal-terms","manage","marketing-home","marketing-pricing","marketing-shell","marketing-support","onboarding","ui","validation"] as const satisfies readonly Namespace[]
+export const NAMESPACES = ["app-analytics","app-appointments","app-availability","app-billing","app-booking-page","app-calendar","app-customers","app-home","app-services","app-settings","app-shell","app-staff","auth","booking","common","email","email-account","email-billing","email-booking","errors","legal-cookies","legal-dpa","legal-notice","legal-privacy","legal-shared","legal-terms","manage","marketing-home","marketing-pages","marketing-pricing","marketing-shell","marketing-support","onboarding","ui","validation"] as const satisfies readonly Namespace[]
 
 type Loader = () => Promise<{ default: unknown }>
 
@@ -109,6 +111,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/ar/legal-terms.json'),
     'manage': () => import('./messages/ar/manage.json'),
     'marketing-home': () => import('./messages/ar/marketing-home.json'),
+    'marketing-pages': () => import('./messages/ar/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/ar/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/ar/marketing-shell.json'),
     'marketing-support': () => import('./messages/ar/marketing-support.json'),
@@ -145,6 +148,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/de/legal-terms.json'),
     'manage': () => import('./messages/de/manage.json'),
     'marketing-home': () => import('./messages/de/marketing-home.json'),
+    'marketing-pages': () => import('./messages/de/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/de/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/de/marketing-shell.json'),
     'marketing-support': () => import('./messages/de/marketing-support.json'),
@@ -181,6 +185,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/el/legal-terms.json'),
     'manage': () => import('./messages/el/manage.json'),
     'marketing-home': () => import('./messages/el/marketing-home.json'),
+    'marketing-pages': () => import('./messages/el/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/el/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/el/marketing-shell.json'),
     'marketing-support': () => import('./messages/el/marketing-support.json'),
@@ -217,6 +222,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/en/legal-terms.json'),
     'manage': () => import('./messages/en/manage.json'),
     'marketing-home': () => import('./messages/en/marketing-home.json'),
+    'marketing-pages': () => import('./messages/en/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/en/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/en/marketing-shell.json'),
     'marketing-support': () => import('./messages/en/marketing-support.json'),
@@ -253,6 +259,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/es/legal-terms.json'),
     'manage': () => import('./messages/es/manage.json'),
     'marketing-home': () => import('./messages/es/marketing-home.json'),
+    'marketing-pages': () => import('./messages/es/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/es/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/es/marketing-shell.json'),
     'marketing-support': () => import('./messages/es/marketing-support.json'),
@@ -289,6 +296,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/fr/legal-terms.json'),
     'manage': () => import('./messages/fr/manage.json'),
     'marketing-home': () => import('./messages/fr/marketing-home.json'),
+    'marketing-pages': () => import('./messages/fr/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/fr/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/fr/marketing-shell.json'),
     'marketing-support': () => import('./messages/fr/marketing-support.json'),
@@ -325,6 +333,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/hi/legal-terms.json'),
     'manage': () => import('./messages/hi/manage.json'),
     'marketing-home': () => import('./messages/hi/marketing-home.json'),
+    'marketing-pages': () => import('./messages/hi/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/hi/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/hi/marketing-shell.json'),
     'marketing-support': () => import('./messages/hi/marketing-support.json'),
@@ -361,6 +370,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/it/legal-terms.json'),
     'manage': () => import('./messages/it/manage.json'),
     'marketing-home': () => import('./messages/it/marketing-home.json'),
+    'marketing-pages': () => import('./messages/it/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/it/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/it/marketing-shell.json'),
     'marketing-support': () => import('./messages/it/marketing-support.json'),
@@ -397,6 +407,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/ja/legal-terms.json'),
     'manage': () => import('./messages/ja/manage.json'),
     'marketing-home': () => import('./messages/ja/marketing-home.json'),
+    'marketing-pages': () => import('./messages/ja/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/ja/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/ja/marketing-shell.json'),
     'marketing-support': () => import('./messages/ja/marketing-support.json'),
@@ -433,6 +444,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/nl/legal-terms.json'),
     'manage': () => import('./messages/nl/manage.json'),
     'marketing-home': () => import('./messages/nl/marketing-home.json'),
+    'marketing-pages': () => import('./messages/nl/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/nl/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/nl/marketing-shell.json'),
     'marketing-support': () => import('./messages/nl/marketing-support.json'),
@@ -469,6 +481,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/pl/legal-terms.json'),
     'manage': () => import('./messages/pl/manage.json'),
     'marketing-home': () => import('./messages/pl/marketing-home.json'),
+    'marketing-pages': () => import('./messages/pl/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/pl/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/pl/marketing-shell.json'),
     'marketing-support': () => import('./messages/pl/marketing-support.json'),
@@ -505,6 +518,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/pt/legal-terms.json'),
     'manage': () => import('./messages/pt/manage.json'),
     'marketing-home': () => import('./messages/pt/marketing-home.json'),
+    'marketing-pages': () => import('./messages/pt/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/pt/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/pt/marketing-shell.json'),
     'marketing-support': () => import('./messages/pt/marketing-support.json'),
@@ -541,6 +555,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/ru/legal-terms.json'),
     'manage': () => import('./messages/ru/manage.json'),
     'marketing-home': () => import('./messages/ru/marketing-home.json'),
+    'marketing-pages': () => import('./messages/ru/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/ru/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/ru/marketing-shell.json'),
     'marketing-support': () => import('./messages/ru/marketing-support.json'),
@@ -577,6 +592,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/tr/legal-terms.json'),
     'manage': () => import('./messages/tr/manage.json'),
     'marketing-home': () => import('./messages/tr/marketing-home.json'),
+    'marketing-pages': () => import('./messages/tr/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/tr/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/tr/marketing-shell.json'),
     'marketing-support': () => import('./messages/tr/marketing-support.json'),
@@ -613,6 +629,7 @@ export const loaders: Partial<Record<Locale, Partial<Record<Namespace, Loader>>>
     'legal-terms': () => import('./messages/zh/legal-terms.json'),
     'manage': () => import('./messages/zh/manage.json'),
     'marketing-home': () => import('./messages/zh/marketing-home.json'),
+    'marketing-pages': () => import('./messages/zh/marketing-pages.json'),
     'marketing-pricing': () => import('./messages/zh/marketing-pricing.json'),
     'marketing-shell': () => import('./messages/zh/marketing-shell.json'),
     'marketing-support': () => import('./messages/zh/marketing-support.json'),

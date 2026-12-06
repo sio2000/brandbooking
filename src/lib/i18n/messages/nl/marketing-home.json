@@ -269,7 +269,7 @@
     "items": {
       "website": {
         "q": "Heb ik een website nodig?",
-        "a": "Nee. Je boekingspagina is je website voor boekingen: een link zoals hournook.com/jouw-bedrijf die je deelt via Instagram, Facebook, Google, WhatsApp of sms. Heb je al een website? Dan kun je de boekingswidget daaraan toevoegen."
+        "a": "Je hebt geen website nodig om Hournook te gebruiken. Je boekingspagina is je website voor boekingen: een link zoals hournook.com/jouw-bedrijf die je deelt via Instagram, Facebook, Google, WhatsApp of sms. Heb je al een website? Dan kun je de boekingswidget daaraan toevoegen."
       },
       "clients": {
         "q": "Hoe boeken mijn klanten?",
@@ -281,7 +281,7 @@
       },
       "fees": {
         "q": "Zijn er kosten per boeking of per teamlid?",
-        "a": "Nee. {price}/maand per bedrijf is inclusief onbeperkt boekingen, je hele team en alle functies. We nemen nooit een deel van wat jij rekent."
+        "a": "Hournook rekent geen kosten per boeking of per teamlid. {price}/maand per bedrijf is inclusief onbeperkt boekingen, je hele team en alle functies. We nemen nooit een deel van wat jij rekent."
       },
       "cancel": {
         "q": "Kunnen klanten hun afspraak annuleren of verzetten?",
@@ -289,11 +289,11 @@
       },
       "pay": {
         "q": "Kunnen klanten online betalen?",
-        "a": "Op dit moment niet. Klanten betalen je zoals nu, bij de afspraak. Hournook laat je de waarde van je afgeronde afspraken zien."
+        "a": "Hournook neemt op dit moment geen online betalingen aan. Klanten betalen je zoals nu, bij de afspraak. Hournook laat je de waarde van je afgeronde afspraken zien."
       },
       "gdpr": {
         "q": "Zijn de gegevens van mijn klanten veilig en AVG-proof?",
-        "a": "Ja. Gegevens worden versleuteld verstuurd, elk bedrijf is volledig gescheiden en bij elk account hoort een verwerkersovereenkomst volgens de AVG. Je kunt de gegevens van een klant op elk moment exporteren of wissen."
+        "a": "Hournook beschermt de gegevens van je klanten en voldoet aan de AVG. Gegevens worden versleuteld verstuurd, elk bedrijf is volledig gescheiden en bij elk account hoort een verwerkersovereenkomst volgens de AVG. Je kunt de gegevens van een klant op elk moment exporteren of wissen."
       },
       "setup": {
         "q": "Ik ben niet zo technisch. Is het moeilijk om in te stellen?",

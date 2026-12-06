@@ -80,11 +80,29 @@ export const LOCALE_COOKIE = 'hn_locale'
 /** Cookie holding the language a customer picked on booking pages. */
 export const BOOKING_LOCALE_COOKIE = 'hn_booking_locale'
 
+/** Industry pages (/for/{slug}); the copy is in the `marketing-pages` catalogue under `industries.<slug>`. */
+export const INDUSTRIES = [
+  'hair-salons',
+  'barbershops',
+  'nail-and-beauty-studios',
+  'clinics',
+  'physiotherapists',
+  'personal-trainers',
+] as const
+export type Industry = (typeof INDUSTRIES)[number]
+
 /** Marketing pages are served under /{locale}/… for every language except English. */
 export const MARKETING_PATHS = [
   '/',
   '/pricing',
   '/support',
+  '/about',
+  '/for/hair-salons',
+  '/for/barbershops',
+  '/for/nail-and-beauty-studios',
+  '/for/clinics',
+  '/for/physiotherapists',
+  '/for/personal-trainers',
   '/terms',
   '/privacy',
   '/dpa',

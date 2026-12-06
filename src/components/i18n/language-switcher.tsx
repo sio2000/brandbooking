@@ -85,7 +85,8 @@ export function LanguageSwitcher({
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
-        aria-label={t('language.change', { language: current.name })}
+        // The visible text (EL or the language name) starts the name, so voice control finds it.
+        aria-label={`${compact ? locale.toUpperCase() : current.name}: ${t('language.change', { language: current.name })}`}
         data-testid="language-switcher"
         disabled={pending}
         className={cn(

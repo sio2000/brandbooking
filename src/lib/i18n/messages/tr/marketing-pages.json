@@ -1,0 +1,219 @@
+{
+  "nav": {
+    "home": "Ana sayfa",
+    "about": "Hournook hakkında",
+    "industries": "Kimler için",
+    "breadcrumb": "Gezinti yolu"
+  },
+  "about": {
+    "meta": {
+      "title": "Hournook hakkında: bir DevTaskHub ürünü",
+      "description": "Hournook, Yunanistan’ın Selanik şehrindeki yazılım geliştirme şirketi DevTaskHub tarafından geliştirilen ve işletilen bir online randevu yazılımıdır. Ürünün ne yaptığı ve bize nasıl ulaşacağınız."
+    },
+    "kicker": "Hakkında",
+    "title": "Hournook’u kim yapıyor",
+    "intro": "Hournook, randevuyla çalışan işletmeler için bir online randevu yazılımıdır. Yunanistan’ın Selanik şehrinde bulunan yazılım geliştirme şirketi DevTaskHub’ın ürünüdür. Hournook’u DevTaskHub geliştirir, barındırır ve destekler.",
+    "product": {
+      "title": "Hournook ne yapar",
+      "text": "Her işletmenin hizmetleri, fiyatları ve boş saatleriyle kendi randevu sayfası olur. Müşteriler uygulama ve hesap olmadan telefondan randevu alır, randevu doğrudan işletmenin takvimine düşer. Hournook onay e-postasını ve 24 saat ile 2 saat önceden hatırlatmaları gönderir. Müşteriler, işletmenin belirlediği sınırlar içinde randevuyu taşıyabilir veya iptal edebilir. Ekip tek bir takvimi paylaşır, işletme sahibi raporları görür ve müşterileri ve randevuları istediği zaman dışa aktarabilir. Aylık {price} tutarındadır, kart gerektirmeyen {days} günlük ücretsiz deneme vardır."
+    },
+    "company": {
+      "title": "Ürünün arkasındaki şirket",
+      "text": "DevTaskHub bir yazılım geliştirme şirketidir. Başka işletmeler için web siteleri ve uygulamalar yapar, Hournook dahil kendi ürünlerini de geliştirir. Yasanın istediği şirket bilgileri <link>yasal bildirimde</link> yer alır."
+    },
+    "contact": {
+      "title": "İletişim",
+      "text": "Hournook hakkındaki sorularınız için <mail>{email}</mail> adresine yazın. İki iş günü içinde İngilizce veya Yunanca yanıt veririz."
+    },
+    "social": {
+      "title": "DevTaskHub internette",
+      "website": "Web sitesi",
+      "instagram": "Instagram",
+      "tiktok": "TikTok"
+    }
+  },
+  "industry": {
+    "kicker": "Kimler için",
+    "cta": "Randevu sayfanızı oluşturun",
+    "pricing": "Fiyatı görün",
+    "how": "Hournook nasıl yardımcı olur",
+    "faq": "Sorular",
+    "others": "Diğer işletmeler için Hournook"
+  },
+  "industries": {
+    "hair-salons": {
+      "name": "Kuaför salonları",
+      "meta": {
+        "title": "Kuaför salonları için online randevu yazılımı",
+        "description": "Salonunuz için bir randevu sayfası: müşteriler hizmeti, kuaförü ve boş saati seçer, e-postayla hatırlatma alır. Aylık {price}, {days} gün ücretsiz deneme."
+      },
+      "title": "Kuaför salonları için online randevu",
+      "intro": "Hournook her kuaför salonuna kendi randevu sayfasını verir. Müşteri kesim veya boya gibi bir hizmet seçer, isterse kuaförünü seçer ve gerçekten boş olan bir saate randevu alır. Randevu salonun takviminde görünür, Hournook da onay ve hatırlatma e-postalarını gönderir.",
+      "s1": {
+        "title": "Her hizmetin kendi süresi",
+        "text": "Boya, fönden daha uzun sürer. Her hizmetin kendi süresi ve fiyatı olur, isterseniz hazırlık veya temizlik için öncesine ya da sonrasına ek süre eklersiniz. Böylece müşterinin gördüğü boş saatler zaten pay bırakır."
+      },
+      "s2": {
+        "title": "Her kuaförün kendi saatleri",
+        "text": "Ekibinizi ekleyin, herkesin hangi hizmetleri yaptığını ve ne zaman çalıştığını belirleyin. Müşteri belirli bir kuaföre ya da boş olan herhangi birine randevu alabilir, tüm randevular tek takvimde yan yana görünür."
+      },
+      "s3": {
+        "title": "Daha az boş koltuk",
+        "text": "Hatırlatmalar randevudan 24 saat ve 2 saat önce gider. Gelemeyecek olan müşteri, belirlediğiniz süre içinde e-postadaki bağlantıdan randevuyu taşır veya iptal eder ve saat başkası için boşalır."
+      },
+      "q1": {
+        "q": "Hournook kullanan bir kuaförde müşteriler belirli bir kuaföre randevu alabilir mi?",
+        "a": "Evet. Müşteri bir kuaför seçer ya da Hournook’un o hizmeti yapan herhangi bir ekip üyesinin saatlerini göstermesine izin verir. Her kuaförün kendi çalışma saatleri ve hizmetleri vardır."
+      },
+      "q2": {
+        "q": "Müşteriler Hournook ile kuaför randevusunu online ödeyebilir mi?",
+        "a": "Hournook şu anda online ödeme almıyor. Müşteriler her zamanki gibi salonda öder, her hizmetin fiyatı randevu sayfasında görünür."
+      }
+    },
+    "barbershops": {
+      "name": "Berberler",
+      "meta": {
+        "title": "Berberler için online randevu yazılımı",
+        "description": "Müşteriler saç ve sakal randevusunu berberleriyle tek bir bağlantıdan alır. E-posta hatırlatmaları, ortak takvim, aylık {price} ve {days} gün ücretsiz deneme."
+      },
+      "title": "Berberler için online randevu",
+      "intro": "Hournook, berberin telefon ve mesaj yerine tek bir bağlantıdan randevu almasını sağlar. Müşteri saç kesimi, sakal tıraşı veya ikisini, bir berberi ve boş bir saati seçer. Randevu dükkanın takvimine düşer ve onay e-postası otomatik gönderilir.",
+      "s1": {
+        "title": "Kısa hizmetler, dolu program",
+        "text": "Hızlı sakal düzeltmeden saç ve sakala kadar her hizmete bir süre verin. Hournook yalnızca randevular, molalar ve izin günleri arasına sığan saatleri sunar, bu yüzden iki müşteri asla aynı saati almaz."
+      },
+      "s2": {
+        "title": "Her yerde tek bağlantı",
+        "text": "Randevu bağlantınızı Instagram biyografinize, Google profilinize, WhatsApp’a ya da tezgahtaki basılı bir QR koda koyun. Düzenli müşteriler bir sonraki tıraşı gece gündüz birkaç dokunuşla alır."
+      },
+      "s3": {
+        "title": "Tüm berberler tek takvimde",
+        "text": "Her berberin kendi saatleri ve hizmetleri vardır. İşletme sahibi tüm dükkanı tek takvimde görür, raporlar da randevuları, gelmeyenleri ve en yoğun günleri gösterir."
+      },
+      "q1": {
+        "q": "Berber müşterilerinin Hournook ile randevu almak için uygulamaya ihtiyacı var mı?",
+        "a": "Uygulama da hesap da gerekmez. Müşteri bağlantıyı tarayıcıda açar, hizmeti, berberi ve saati seçer, adını, e-postasını ve telefonunu girer."
+      },
+      "q2": {
+        "q": "Hournook kullanan bir berber randevusuz müşteri almaya devam edebilir mi?",
+        "a": "Evet. Hournook yalnızca alınan randevuları yönetir. Takvimde zaman bloke edebilir veya randevusuz gelen müşteri için kendiniz randevu ekleyebilirsiniz."
+      }
+    },
+    "nail-and-beauty-studios": {
+      "name": "Tırnak ve güzellik stüdyoları",
+      "meta": {
+        "title": "Tırnak ve güzellik stüdyoları için online randevu yazılımı",
+        "description": "Manikür, pedikür, kirpik, kaş ve cilt bakımı için bir randevu sayfası. Müşteriler boş saatlere randevu alır, hatırlatma alır ve randevuyu taşıyabilir. Aylık {price}."
+      },
+      "title": "Tırnak ve güzellik stüdyoları için online randevu",
+      "intro": "Hournook, tırnak ve güzellik stüdyolarına müşterinin kalıcı oje, kirpik lifting veya cilt bakımı gibi bir işlem seçip boş bir saate randevu aldığı bir sayfa verir. Stüdyo randevuyu takviminde görür, Hournook da onayı ve hatırlatmaları e-postayla gönderir.",
+      "s1": {
+        "title": "İşlemler sattığınız gibi gruplanır",
+        "text": "Hizmetleri tırnak, kirpik ve kaş ya da cilt bakımı gibi kategorilere ayırın, her birinin kendi süresi ve fiyatı olsun. Kayıt olurken Hournook işletme türünüze uygun tipik hizmetler önerir, hepsini değiştirebilirsiniz."
+      },
+      "s2": {
+        "title": "Müşteriler arasında temizlik için zaman",
+        "text": "Bir işlemin öncesine veya sonrasına birkaç dakika ekleyin. Hournook bu süreyi boş tutar, böylece sonraki müşteri masanızı hazırlamanız gereken dakikalara randevu almaz."
+      },
+      "s3": {
+        "title": "Müşterilerinizi tanıyın",
+        "text": "Her randevu müşteri listenizi iletişim bilgileri ve ziyaret geçmişiyle doldurur. Alerjiler veya tercih edilen tırnak şekli gibi yalnızca ekibinizin göreceği özel notlar ekleyin."
+      },
+      "q1": {
+        "q": "Bir tırnak stüdyosu Hournook ile son dakika randevularını engelleyebilir mi?",
+        "a": "Evet. Bir randevu için gereken en kısa süreyi, örneğin iki saati, ve ne kadar ileriye randevu alınabileceğini siz belirlersiniz. Müşterinin randevuyu kendisi ne zamana kadar iptal edebileceğine veya taşıyabileceğine de siz karar verirsiniz."
+      },
+      "q2": {
+        "q": "Bir güzellik salonu Hournook randevu sayfasını kendi web sitesine ekleyebilir mi?",
+        "a": "Evet. Bağlantıyı paylaşmanın yanında randevu widget’ını mevcut bir web sitesine ekleyebilirsiniz, böylece müşteriler siteden ayrılmadan randevu alır."
+      }
+    },
+    "clinics": {
+      "name": "Klinikler ve muayenehaneler",
+      "meta": {
+        "title": "Klinikler ve muayenehaneler için online randevu",
+        "description": "Hastalar, doktorlarınızın boş olduğu saatlere online randevu alır. E-posta ile onay ve hatırlatma, GDPR veri işleme sözleşmesi dahil. Aylık {price}."
+      },
+      "title": "Klinikler için online randevu",
+      "intro": "Hournook, kliniklerin, muayenehanelerin ve diş hekimlerinin online randevu almasını sağlar. Hasta ilk muayene veya kontrol gibi bir ziyaret türü ve bir doktorun boş olduğu saati seçer. Randevu muayenehanenin takvimine düşer, hasta da e-postayla onay alır.",
+      "s1": {
+        "title": "Her doktorun programına uyulur",
+        "text": "Her doktor için çalışma saatlerini, molaları ve izin günlerini, ayrıca sunduğu ziyaret türlerini belirleyin. Hastalar yalnızca gerçekten boş saatleri görür, böylece resepsiyon çifte randevularla uğraşmaz."
+      },
+      "s2": {
+        "title": "Daha az kaçırılan randevu",
+        "text": "Hastalar ziyaretten 24 saat ve 2 saat önce hatırlatma alır. Gelemezlerse, e-postadaki bağlantıyla seçtiğiniz süre içinde randevuyu taşıyabilir veya iptal edebilirler ve saat yeniden boşalır."
+      },
+      "s3": {
+        "title": "Özenle işlenen veriler",
+        "text": "Hournook’ta her işletme ayrı tutulur, bağlantılar şifrelidir ve her hesapla birlikte GDPR uyumlu bir veri işleme sözleşmesi gelir. Hournook bir randevu aracıdır, hasta dosyası değildir, bu yüzden hastalardan sağlık bilgisi istemez."
+      },
+      "q1": {
+        "q": "Hournook GDPR kapsamında tıbbi randevular için uygun mu?",
+        "a": "Hournook her hesapta bir GDPR veri işleme sözleşmesi içerir ve yalnızca randevu için gerekenleri toplar: ad, e-posta ve telefon. Tıbbi kayıt saklamak için yapılmadığından klinik bilgileri kendi tıbbi sisteminizde tutun."
+      },
+      "q2": {
+        "q": "Hastalar Hournook’ta belirli bir doktora randevu alabilir mi?",
+        "a": "Evet. Her doktorun kendi saatleri ve ziyaret türleri vardır, hasta bir doktor seçer ya da o ziyareti sunan herhangi biriyle ilk boş saati alır."
+      }
+    },
+    "physiotherapists": {
+      "name": "Fizyoterapistler",
+      "meta": {
+        "title": "Fizyoterapistler için online randevu yazılımı",
+        "description": "Hastalar değerlendirme ve seansları online alır, hatırlatmalar gelmeme oranını azaltır. Tüm ekip için tek takvim. Aylık {price}, {days} gün ücretsiz deneme."
+      },
+      "title": "Fizyoterapistler için online randevu",
+      "intro": "Hournook, fizyoterapi merkezine değerlendirme ve tedavi seansları için bir randevu sayfası verir. Hasta telefonundan boş bir saate randevu alır, seans merkezin takvimine düşer ve Hournook onay ile hatırlatma e-postalarını gönderir. Böylece terapist tedaviye odaklanır.",
+      "s1": {
+        "title": "Farklı sürelerde seanslar",
+        "text": "İlk değerlendirme genellikle kontrol seansından uzun sürer. Her seans türüne kendi süresini ve fiyatını verin, not almak için sonrasına zaman ekleyin, böylece program gerçekçi kalır."
+      },
+      "s2": {
+        "title": "Hasta bir sonraki seansı kendisi alır",
+        "text": "Sık gelen hastalar bir sonraki seansı tedavi saatlerinde telefon etmek yerine, uygun olduklarında aynı bağlantıdan alır."
+      },
+      "s3": {
+        "title": "Haftanın nasıl geçtiğini görün",
+        "text": "Raporlar kaç seans alındığını, kaç hastanın gelmediğini ve en yoğun günleri gösterir. Böylece saatleri ve personeli planlayabilirsiniz."
+      },
+      "q1": {
+        "q": "Birden fazla terapisti olan bir fizyoterapi merkezi Hournook kullanabilir mi?",
+        "a": "Evet. Tek bir plan tüm ekibi kapsar. Her terapistin kendi saatleri ve seans türleri vardır, tüm randevular ortak bir takvimde görünür."
+      },
+      "q2": {
+        "q": "Hournook fizyoterapi hastalarına randevu hatırlatması gönderir mi?",
+        "a": "Evet. Hournook randevudan hemen sonra onay e-postası, seanstan 24 saat ve 2 saat önce de hatırlatma gönderir."
+      }
+    },
+    "personal-trainers": {
+      "name": "Kişisel antrenörler ve stüdyolar",
+      "meta": {
+        "title": "Kişisel antrenörler için online randevu yazılımı",
+        "description": "Kişisel antrenman, değerlendirme ve ikili seanslar için bir randevu sayfası. Müşteriler boş saatlere randevu alır ve hatırlatma alır. Tüm stüdyo için tek plan, aylık {price}."
+      },
+      "title": "Kişisel antrenörler ve stüdyolar için online randevu",
+      "intro": "Hournook, kişisel antrenörlerin ve küçük antrenman stüdyolarının tek bir bağlantıdan seans randevusu almasını sağlar. Müşteri kişisel antrenman veya kondisyon değerlendirmesi gibi bir seans türü ve boş bir saat seçer. Seans antrenörün takvimine düşer, müşteri de e-postayla onay alır.",
+      "s1": {
+        "title": "Sizin saatleriniz, sizin kurallarınız",
+        "text": "Antrenman saatlerinizi, molalarınızı ve izin günlerinizi, ne kadar önceden haber istediğinizi ve müşterilerin ne kadar ileriye randevu alabileceğini belirleyin. Hournook yalnızca uygun saatleri gösterir."
+      },
+      "s2": {
+        "title": "Birden fazla antrenörlü stüdyo",
+        "text": "Her antrenörün kendi programı ve seans türleri vardır. Müşteri sevdiği antrenöre randevu alır, stüdyo tüm seansları tek takvimde görür."
+      },
+      "s3": {
+        "title": "Daha az mesaj, daha az gelmeyen",
+        "text": "Müşteriler kurallarınız içinde telefondan randevu alır, taşır ve iptal eder, her seanstan önce hatırlatma gider. Antrenmanlar arasında mesajlara daha az zaman ayırırsınız."
+      },
+      "q1": {
+        "q": "Kişisel antrenör Hournook randevu bağlantısını Instagram’da paylaşabilir mi?",
+        "a": "Evet. Randevu sayfanızın Instagram biyografinize koyabileceğiniz, WhatsApp’tan gönderebileceğiniz veya salon için QR kod olarak basabileceğiniz bir bağlantısı vardır."
+      },
+      "q2": {
+        "q": "Hournook kişisel antrenörlerden randevu başına ücret alır mı?",
+        "a": "Hayır. Plan aylık {price} tutarındadır ve sınırsız randevu, tüm ekip ve tüm özellikleri içerir. Hournook aldığınız ücretten asla pay almaz."
+      }
+    }
+  }
+}

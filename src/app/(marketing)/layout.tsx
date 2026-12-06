@@ -7,7 +7,7 @@ import { MarketingMotion } from '@/components/marketing/marketing-motion'
 import { SiteHeader } from '@/components/marketing/site-header'
 import { Container } from '@/components/marketing/section'
 import { ThemeSwitcher } from '@/components/providers/theme'
-import { localizedPath } from '@/lib/i18n/config'
+import { INDUSTRIES, localizedPath } from '@/lib/i18n/config'
 import { openGraphLocale } from '@/lib/i18n/seo'
 import { company } from '@/lib/legal'
 import { site, socialImage } from '@/lib/site'
@@ -45,6 +45,7 @@ const footerColumns = [
       { href: '/#features', key: 'features', localized: true },
       { href: '/pricing', key: 'pricing', localized: true },
       { href: '/#faq', key: 'faq', localized: true },
+      { href: '/about', key: 'about', localized: true },
     ],
   },
   {
@@ -68,8 +69,9 @@ const footerColumns = [
 ] as const
 
 export default async function MarketingLayout({ children }: { children: React.ReactNode }) {
-  const [t, locale, price] = await Promise.all([
+  const [t, pages, locale, price] = await Promise.all([
     getT('marketing-shell'),
+    getT('marketing-pages'),
     getLocale(),
     getFormatLocale().then(getPlanPrice),
   ])
@@ -92,7 +94,7 @@ export default async function MarketingLayout({ children }: { children: React.Re
 
         <footer className="border-t border-border bg-surface-2/60">
           <Container className="py-14 sm:py-16">
-            <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-8">
+            <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1fr] lg:gap-8">
               <div className="col-span-2 max-w-xs sm:col-span-3 lg:col-span-1">
                 <Link
                   href={localizedPath('/', locale)}
@@ -118,6 +120,23 @@ export default async function MarketingLayout({ children }: { children: React.Re
                   />
                 </div>
               </div>
+              <nav aria-label={pages('nav.industries')}>
+                <h2 className="font-sans text-sm font-semibold tracking-normal text-foreground">
+                  {pages('nav.industries')}
+                </h2>
+                <ul className="mt-3 space-y-0.5">
+                  {INDUSTRIES.map((i) => (
+                    <li key={i}>
+                      <Link
+                        href={localizedPath(`/for/${i}`, locale)}
+                        className="-mx-1 inline-flex min-h-10 items-center rounded-md px-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
+                      >
+                        {pages(`industries.${i}.name`)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
               {footerColumns.map((col) => (
                 <nav key={col.key} aria-label={t(`footer.columns.${col.key}`)}>
                   <h2 className="font-sans text-sm font-semibold tracking-normal text-foreground">
@@ -130,7 +149,7 @@ export default async function MarketingLayout({ children }: { children: React.Re
                           href={l.localized ? localizedPath(l.href, locale) : l.href}
                           className="-mx-1 inline-flex min-h-10 items-center rounded-md px-1 text-sm text-muted-foreground transition-colors hover:text-foreground"
                         >
-                          {t(`footer.links.${l.key}`)}
+                          {l.key === 'about' ? pages('nav.about') : t(`footer.links.${l.key}`)}
                         </Link>
                       </li>
                     ))}

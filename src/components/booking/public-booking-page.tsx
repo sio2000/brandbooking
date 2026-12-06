@@ -47,11 +47,13 @@ export async function bookingPageMetadata(slug: string): Promise<Metadata> {
   const description =
     b.seoDescription || b.description?.slice(0, 160) || t('meta.description', { business: b.name })
   const image = r.data.business.coverUrl ?? r.data.business.logoUrl
+  // A page that cannot take bookings (paused, expired trial) is thin for search: keep it out.
+  const indexable = b.allowIndexing && (await bookingState(b)).accepting
   return {
     title: { absolute: title },
     description,
     alternates: { canonical: bookingPath(b.slug) },
-    robots: b.allowIndexing ? { index: true, follow: true } : { index: false, follow: false },
+    robots: indexable ? { index: true, follow: true } : { index: false, follow: false },
     openGraph: {
       type: 'website',
       title,

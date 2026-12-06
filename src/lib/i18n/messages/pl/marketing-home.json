@@ -269,7 +269,7 @@
     "items": {
       "website": {
         "q": "Czy potrzebuję strony internetowej?",
-        "a": "Nie. Strona rezerwacji to Twoja strona do rezerwacji: link w rodzaju hournook.com/twoja-firma, który udostępnisz na Instagramie, Facebooku, w Google, na WhatsAppie lub SMS-em. Jeśli masz już stronę, możesz dodać do niej widżet rezerwacji."
+        "a": "Do korzystania z Hournook nie potrzebujesz strony internetowej. Strona rezerwacji to Twoja strona do rezerwacji: link w rodzaju hournook.com/twoja-firma, który udostępnisz na Instagramie, Facebooku, w Google, na WhatsAppie lub SMS-em. Jeśli masz już stronę, możesz dodać do niej widżet rezerwacji."
       },
       "clients": {
         "q": "Jak klienci rezerwują wizyty?",
@@ -281,7 +281,7 @@
       },
       "fees": {
         "q": "Czy są opłaty za rezerwację albo za członka zespołu?",
-        "a": "Nie. {price} miesięcznie za firmę obejmuje nielimitowane rezerwacje, cały zespół i wszystkie funkcje. Nigdy nie bierzemy prowizji od Twoich cen."
+        "a": "Hournook nie pobiera opłat za rezerwację ani za członka zespołu. {price} miesięcznie za firmę obejmuje nielimitowane rezerwacje, cały zespół i wszystkie funkcje. Nigdy nie bierzemy prowizji od Twoich cen."
       },
       "cancel": {
         "q": "Czy klienci mogą odwołać lub przełożyć wizytę?",
@@ -289,11 +289,11 @@
       },
       "pay": {
         "q": "Czy klienci mogą płacić online?",
-        "a": "Na razie nie. Klienci płacą Ci tak jak dziś, na wizycie. Hournook pokazuje wartość Twoich zrealizowanych wizyt."
+        "a": "Hournook na razie nie przyjmuje płatności online. Klienci płacą Ci tak jak dziś, na wizycie. Hournook pokazuje wartość Twoich zrealizowanych wizyt."
       },
       "gdpr": {
         "q": "Czy dane moich klientów są bezpieczne i zgodne z RODO?",
-        "a": "Tak. Dane są szyfrowane podczas przesyłania, każda firma jest całkowicie oddzielona, a każde konto obejmuje umowę powierzenia przetwarzania danych zgodną z RODO. Dane klienta możesz wyeksportować lub usunąć w dowolnej chwili."
+        "a": "Hournook chroni dane Twoich klientów i jest zgodny z RODO. Dane są szyfrowane podczas przesyłania, każda firma jest całkowicie oddzielona, a każde konto obejmuje umowę powierzenia przetwarzania danych zgodną z RODO. Dane klienta możesz wyeksportować lub usunąć w dowolnej chwili."
       },
       "setup": {
         "q": "Nie znam się na technologii. Czy konfiguracja jest trudna?",

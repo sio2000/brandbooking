@@ -69,6 +69,15 @@ export default async function HomePage() {
           addressLocality: company.address.city,
           addressCountry: 'GR',
         },
+        // Hournook has no social profiles of its own yet; the company that makes it does.
+        parentOrganization: {
+          '@type': 'Organization',
+          '@id': `${company.website}/#organization`,
+          name: 'DevTaskHub',
+          url: company.website,
+          email: company.email,
+          sameAs: [company.profiles.instagram, company.profiles.tiktok],
+        },
       },
       {
         '@type': 'WebSite',

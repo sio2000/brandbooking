@@ -156,7 +156,7 @@ export const businesses = pgTable('businesses', {
   publishedAt: tstz('published_at'),
   pausedMessage: text('paused_message'),
   pausedUntil: tstz('paused_until'),
-  allowIndexing: boolean('allow_indexing').notNull().default(true),
+  allowIndexing: boolean('allow_indexing').notNull().default(false),
   seoTitle: text('seo_title'),
   seoDescription: text('seo_description'),
   showStaffOnPage: boolean('show_staff_on_page').notNull().default(true),

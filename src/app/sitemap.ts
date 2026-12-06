@@ -7,6 +7,7 @@ import { LOCALES, MARKETING_PATHS, localizedPath } from '@/lib/i18n/config'
 import { hreflangLinks } from '@/lib/i18n/seo'
 import { absoluteUrl } from '@/lib/site'
 import { bookingPath } from '@/lib/booking-url'
+import { bookingState } from '@/server/booking/public'
 
 export const dynamic = 'force-dynamic'
 export const revalidate = 3600
@@ -16,7 +17,7 @@ const PAGES_SECONDS = 24 * 60 * 60
 
 async function indexablePages() {
   const rows = await db()
-    .select({ slug: businesses.slug, updatedAt: businesses.updatedAt })
+    .select()
     .from(businesses)
     .where(
       and(
@@ -27,8 +28,12 @@ async function indexablePages() {
       ),
     )
     .limit(45_000)
+  // Same rule as the page's robots tag: only pages that can take bookings now.
+  // shortcut: one billing lookup per page, fine at today's size and read once a day; move to a SQL join past a few hundred pages.
+  const open = []
+  for (const r of rows) if ((await bookingState(r)).accepting) open.push(r)
   // Plain strings, so the list survives the cache unchanged.
-  return rows.map((r) => ({ slug: r.slug, updatedAt: r.updatedAt.toISOString() }))
+  return open.map((r) => ({ slug: r.slug, updatedAt: r.updatedAt.toISOString() }))
 }
 
 /**

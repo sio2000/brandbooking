@@ -152,6 +152,15 @@ export function resolveLocale(request: NextRequest): LocaleDecision {
     redirect.pathname = moved
     return { redirect, permanent: true, cookies: [] }
   }
+  // /el/ and /pricing/ answer under one address only: the one without the slash.
+  if (url.pathname.length > 1 && url.pathname.endsWith('/')) {
+    const trimmed = url.pathname.replace(/\/+$/, '') || '/'
+    if (isMarketingPath(splitLocalePath(trimmed).path)) {
+      const redirect = url.clone()
+      redirect.pathname = trimmed
+      return { redirect, permanent: true, cookies: [] }
+    }
+  }
   const cookieLocale = request.cookies.get(LOCALE_COOKIE)?.value
   const { locale: prefixed, path } = splitLocalePath(url.pathname)
 

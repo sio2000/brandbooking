@@ -269,7 +269,7 @@
     "items": {
       "website": {
         "q": "Mi serve un sito web?",
-        "a": "No. La tua pagina di prenotazione è il tuo sito per le prenotazioni: un link come hournook.com/la-tua-attivita da condividere su Instagram, Facebook, Google, WhatsApp o via SMS. Se hai già un sito, puoi aggiungerci il widget di prenotazione."
+        "a": "Per usare Hournook non serve un sito web. La tua pagina di prenotazione è il tuo sito per le prenotazioni: un link come hournook.com/la-tua-attivita da condividere su Instagram, Facebook, Google, WhatsApp o via SMS. Se hai già un sito, puoi aggiungerci il widget di prenotazione."
       },
       "clients": {
         "q": "Come prenotano i miei clienti?",
@@ -281,7 +281,7 @@
       },
       "fees": {
         "q": "Ci sono costi per prenotazione o per membro del team?",
-        "a": "No. {price}/mese per attività include prenotazioni illimitate, tutto il tuo team e ogni funzione. Non prendiamo mai una percentuale su quello che fai pagare."
+        "a": "Hournook non applica costi per prenotazione né per membro del team. {price}/mese per attività include prenotazioni illimitate, tutto il tuo team e ogni funzione. Non prendiamo mai una percentuale su quello che fai pagare."
       },
       "cancel": {
         "q": "I clienti possono cancellare o spostare l’appuntamento?",
@@ -289,11 +289,11 @@
       },
       "pay": {
         "q": "I clienti possono pagare online?",
-        "a": "Per ora no. I clienti ti pagano come fanno oggi, all’appuntamento. Hournook ti mostra il valore degli appuntamenti completati."
+        "a": "Al momento Hournook non accetta pagamenti online. I clienti ti pagano come fanno oggi, all’appuntamento. Hournook ti mostra il valore degli appuntamenti completati."
       },
       "gdpr": {
         "q": "I dati dei miei clienti sono al sicuro e conformi al GDPR?",
-        "a": "Sì. I dati sono cifrati durante la trasmissione, ogni attività è completamente separata e ogni account include un accordo sul trattamento dei dati conforme al GDPR. Puoi esportare o cancellare i dati di un cliente in qualsiasi momento."
+        "a": "Hournook protegge i dati dei tuoi clienti ed è conforme al GDPR. I dati sono cifrati durante la trasmissione, ogni attività è completamente separata e ogni account include un accordo sul trattamento dei dati conforme al GDPR. Puoi esportare o cancellare i dati di un cliente in qualsiasi momento."
       },
       "setup": {
         "q": "Non sono pratico di tecnologia. È difficile da configurare?",

@@ -19,6 +19,11 @@ export const company = {
   gemiNumber: '186989906000',
   email: 'devtaskhub@devtaskhub.com',
   website: 'https://devtaskhub.com',
+  /** DevTaskHub's official public profiles (schema.org sameAs, About page). Hournook has none of its own yet. */
+  profiles: {
+    instagram: 'https://www.instagram.com/devtaskhub/',
+    tiktok: 'https://www.tiktok.com/@devtaskhub',
+  },
 } as const
 
 export const companyAddress = `${company.address.street}, ${company.address.postalCode} ${company.address.city}, ${company.address.country}`

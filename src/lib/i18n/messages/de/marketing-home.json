@@ -269,7 +269,7 @@
     "items": {
       "website": {
         "q": "Brauche ich eine Website?",
-        "a": "Nein. Ihre Buchungsseite ist Ihre Website für Buchungen: ein Link wie hournook.com/ihr-unternehmen, den Sie auf Instagram, Facebook, Google, WhatsApp oder per SMS teilen. Wenn Sie schon eine Website haben, können Sie dort das Buchungs-Widget einbauen."
+        "a": "Für Hournook brauchen Sie keine Website. Ihre Buchungsseite ist Ihre Website für Buchungen: ein Link wie hournook.com/ihr-unternehmen, den Sie auf Instagram, Facebook, Google, WhatsApp oder per SMS teilen. Wenn Sie schon eine Website haben, können Sie dort das Buchungs-Widget einbauen."
       },
       "clients": {
         "q": "Wie buchen meine Kunden?",
@@ -281,7 +281,7 @@
       },
       "fees": {
         "q": "Gibt es Gebühren pro Buchung oder pro Teammitglied?",
-        "a": "Nein. {price}/Monat pro Unternehmen umfasst unbegrenzte Buchungen, Ihr ganzes Team und alle Funktionen. Wir verdienen nie an Ihren Preisen mit."
+        "a": "Hournook berechnet keine Gebühren pro Buchung oder pro Teammitglied. {price}/Monat pro Unternehmen umfasst unbegrenzte Buchungen, Ihr ganzes Team und alle Funktionen. Wir verdienen nie an Ihren Preisen mit."
       },
       "cancel": {
         "q": "Können Kunden ihren Termin absagen oder verschieben?",
@@ -289,11 +289,11 @@
       },
       "pay": {
         "q": "Können Kunden online bezahlen?",
-        "a": "Derzeit nicht. Kunden bezahlen Sie wie gewohnt beim Termin. Hournook zeigt Ihnen den Wert Ihrer abgeschlossenen Termine."
+        "a": "Hournook nimmt derzeit keine Onlinezahlungen an. Kunden bezahlen Sie wie gewohnt beim Termin. Hournook zeigt Ihnen den Wert Ihrer abgeschlossenen Termine."
       },
       "gdpr": {
         "q": "Sind die Daten meiner Kunden sicher und DSGVO-konform?",
-        "a": "Ja. Daten werden bei der Übertragung verschlüsselt, jedes Unternehmen ist vollständig getrennt, und zu jedem Konto gehört ein Auftragsverarbeitungsvertrag nach DSGVO. Sie können die Daten eines Kunden jederzeit exportieren oder löschen."
+        "a": "Hournook schützt die Daten Ihrer Kunden und erfüllt die DSGVO. Daten werden bei der Übertragung verschlüsselt, jedes Unternehmen ist vollständig getrennt, und zu jedem Konto gehört ein Auftragsverarbeitungsvertrag nach DSGVO. Sie können die Daten eines Kunden jederzeit exportieren oder löschen."
       },
       "setup": {
         "q": "Ich bin nicht so technikaffin. Ist die Einrichtung schwierig?",

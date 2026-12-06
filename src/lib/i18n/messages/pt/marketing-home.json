@@ -269,7 +269,7 @@
     "items": {
       "website": {
         "q": "Preciso de um site?",
-        "a": "Não. A sua página de reservas é o seu site para reservas: uma ligação como hournook.com/o-seu-negocio que pode partilhar no Instagram, Facebook, Google, WhatsApp ou por SMS. Se já tiver um site, pode adicionar-lhe o widget de reservas."
+        "a": "Não precisa de um site para usar o Hournook. A sua página de reservas é o seu site para reservas: uma ligação como hournook.com/o-seu-negocio que pode partilhar no Instagram, Facebook, Google, WhatsApp ou por SMS. Se já tiver um site, pode adicionar-lhe o widget de reservas."
       },
       "clients": {
         "q": "Como é que os meus clientes reservam?",
@@ -281,7 +281,7 @@
       },
       "fees": {
         "q": "Há taxas por reserva ou por membro da equipa?",
-        "a": "Não. {price}/mês por negócio inclui reservas ilimitadas, toda a equipa e todas as funcionalidades. Nunca ficamos com uma parte do que cobra."
+        "a": "O Hournook não cobra taxas por reserva nem por membro da equipa. {price}/mês por negócio inclui reservas ilimitadas, toda a equipa e todas as funcionalidades. Nunca ficamos com uma parte do que cobra."
       },
       "cancel": {
         "q": "Os clientes podem cancelar ou reagendar a marcação?",
@@ -289,11 +289,11 @@
       },
       "pay": {
         "q": "Os clientes podem pagar online?",
-        "a": "Para já, não. Os clientes pagam-lhe como hoje, na marcação. A Hournook mostra-lhe o valor das marcações concluídas."
+        "a": "De momento o Hournook não aceita pagamentos online. Os clientes pagam-lhe como hoje, na marcação. A Hournook mostra-lhe o valor das marcações concluídas."
       },
       "gdpr": {
         "q": "Os dados dos meus clientes estão seguros e cumprem o RGPD?",
-        "a": "Sim. Os dados são encriptados em trânsito, cada negócio está totalmente separado e cada conta inclui um acordo de tratamento de dados nos termos do RGPD. Pode exportar ou apagar os dados de um cliente a qualquer momento."
+        "a": "O Hournook protege os dados dos seus clientes e cumpre o RGPD. Os dados são encriptados em trânsito, cada negócio está totalmente separado e cada conta inclui um acordo de tratamento de dados nos termos do RGPD. Pode exportar ou apagar os dados de um cliente a qualquer momento."
       },
       "setup": {
         "q": "Não me dou bem com tecnologia. É difícil de configurar?",

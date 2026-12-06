@@ -51,7 +51,7 @@ describe('booking links live at hournook.com/{slug}', () => {
       expect(slugSchema.safeParse(s).success, s).toBe(false)
     for (const l of LOCALES) expect(RESERVED_SLUGS.has(l), l).toBe(true)
     // Words that are not pages stay free for businesses.
-    for (const s of ['blog', 'help', 'about', 'studio-nova', 'iatreio'])
+    for (const s of ['blog', 'help', 'studio-nova', 'iatreio'])
       expect(slugSchema.safeParse(s).success, s).toBe(true)
   })
 

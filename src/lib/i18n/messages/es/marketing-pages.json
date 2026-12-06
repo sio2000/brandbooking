@@ -1,0 +1,219 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre Hournook",
+    "industries": "Para quién es",
+    "breadcrumb": "Ruta de navegación"
+  },
+  "about": {
+    "meta": {
+      "title": "Sobre Hournook, un producto de DevTaskHub",
+      "description": "Hournook es un software de reservas online creado y gestionado por DevTaskHub, una empresa de desarrollo de software de Salónica, Grecia. Qué hace el producto y cómo contactarnos."
+    },
+    "kicker": "Sobre nosotros",
+    "title": "Quién hace Hournook",
+    "intro": "Hournook es un software de reservas online para negocios que trabajan con cita previa. Es un producto de DevTaskHub, una empresa de desarrollo de software con sede en Salónica, Grecia, que lo desarrolla, lo aloja y le da soporte.",
+    "product": {
+      "title": "Qué hace Hournook",
+      "text": "Cada negocio tiene su propia página de reservas con sus servicios, precios y horas libres. Los clientes reservan desde el móvil sin app y sin cuenta, y la cita entra directamente en la agenda del negocio. Hournook envía el email de confirmación y recordatorios 24 horas y 2 horas antes. Los clientes pueden cambiar o cancelar dentro de los límites que fija el negocio. El equipo comparte una agenda, y el propietario ve informes y puede exportar clientes y citas cuando quiera. Cuesta {price} al mes, con una prueba gratuita de {days} días sin tarjeta."
+    },
+    "company": {
+      "title": "La empresa que lo respalda",
+      "text": "DevTaskHub es una empresa de desarrollo de software. Crea webs y aplicaciones para otros negocios y también desarrolla productos propios, entre ellos Hournook. Los datos de la empresa que exige la ley están en el <link>aviso legal</link>."
+    },
+    "contact": {
+      "title": "Contacto",
+      "text": "Si tienes preguntas sobre Hournook, escribe a <mail>{email}</mail>. Respondemos en inglés o en griego en un plazo de dos días hábiles."
+    },
+    "social": {
+      "title": "DevTaskHub en internet",
+      "website": "Sitio web",
+      "instagram": "Instagram",
+      "tiktok": "TikTok"
+    }
+  },
+  "industry": {
+    "kicker": "Para quién es",
+    "cta": "Crea tu página de reservas",
+    "pricing": "Ver precios",
+    "how": "Cómo ayuda Hournook",
+    "faq": "Preguntas",
+    "others": "Hournook para otros negocios"
+  },
+  "industries": {
+    "hair-salons": {
+      "name": "Peluquerías",
+      "meta": {
+        "title": "Software de reservas online para peluquerías",
+        "description": "Una página de reservas para tu peluquería: los clientes eligen servicio, estilista y hora libre, y reciben recordatorios por email. {price}/mes, {days} días de prueba gratis."
+      },
+      "title": "Reservas online para peluquerías",
+      "intro": "Hournook da a cada peluquería su propia página de reservas. El cliente elige un servicio, como un corte o un tinte, escoge estilista si quiere y reserva una hora que está realmente libre. La reserva aparece en la agenda del salón y Hournook envía los emails de confirmación y recordatorio.",
+      "s1": {
+        "title": "Cada servicio con su duración",
+        "text": "Un tinte dura más que un peinado. Cada servicio tiene su propia duración y precio, y si quieres un tiempo antes o después para preparar o limpiar, así las horas libres que ve el cliente ya dejan margen."
+      },
+      "s2": {
+        "title": "Cada estilista con su horario",
+        "text": "Añade a tu equipo e indica qué servicios hace cada persona y cuándo trabaja. El cliente puede reservar con un estilista concreto o con quien esté libre, y todas las citas se ven juntas en una agenda."
+      },
+      "s3": {
+        "title": "Menos sillas vacías",
+        "text": "Los recordatorios salen 24 horas y 2 horas antes de la cita. Quien no puede venir cambia o cancela desde el enlace de su email, dentro del plazo que tú fijas, y el hueco queda libre para otra persona."
+      },
+      "q1": {
+        "q": "¿Pueden los clientes reservar con un estilista concreto en una peluquería que usa Hournook?",
+        "a": "Sí. El cliente elige estilista o deja que Hournook muestre horas de cualquier persona del equipo que haga ese servicio. Cada estilista tiene su propio horario y sus propios servicios."
+      },
+      "q2": {
+        "q": "¿Pueden los clientes pagar online una cita de peluquería con Hournook?",
+        "a": "Por ahora Hournook no acepta pagos online. Los clientes pagan en el salón como siempre, y el precio de cada servicio aparece en la página de reservas."
+      }
+    },
+    "barbershops": {
+      "name": "Barberías",
+      "meta": {
+        "title": "Software de reservas online para barberías",
+        "description": "Tus clientes reservan corte y barba con su barbero desde un solo enlace. Recordatorios por email, una agenda compartida, {price}/mes con {days} días de prueba gratis."
+      },
+      "title": "Reservas online para barberías",
+      "intro": "Hournook permite a una barbería recibir reservas desde un enlace en lugar de llamadas y mensajes. El cliente elige corte, arreglo de barba o ambos, un barbero y una hora libre, y la cita aparece en la agenda del local con un email de confirmación que se envía solo.",
+      "s1": {
+        "title": "Servicios cortos, agenda llena",
+        "text": "Fija la duración de cada servicio, desde un arreglo rápido de barba hasta corte y barba juntos. Hournook solo ofrece horas que encajan entre las reservas, los descansos y los días libres, así que dos clientes nunca reciben la misma hora."
+      },
+      "s2": {
+        "title": "Un enlace en todas partes",
+        "text": "Pon tu enlace de reservas en la bio de Instagram, en tu perfil de Google, en WhatsApp o en un código QR impreso en el mostrador. Los clientes habituales reservan su próximo corte en unos toques, de día o de noche."
+      },
+      "s3": {
+        "title": "Todos los barberos en una agenda",
+        "text": "Cada barbero tiene su horario y sus servicios. El propietario ve toda la barbería en una agenda, y los informes muestran reservas, ausencias y los días con más trabajo."
+      },
+      "q1": {
+        "q": "¿Necesitan una app los clientes de una barbería para reservar con Hournook?",
+        "a": "No hace falta app ni cuenta. El cliente abre el enlace de reservas en el navegador, elige servicio, barbero y hora, y escribe su nombre, email y teléfono."
+      },
+      "q2": {
+        "q": "¿Puede una barbería seguir atendiendo sin cita cuando usa Hournook?",
+        "a": "Sí. Hournook solo gestiona las citas que se reservan. Puedes bloquear tiempo en la agenda o añadir tú mismo una cita para un cliente que entra sin reserva."
+      }
+    },
+    "nail-and-beauty-studios": {
+      "name": "Centros de uñas y estética",
+      "meta": {
+        "title": "Software de reservas online para centros de uñas y estética",
+        "description": "Una página de reservas para manicura, pedicura, pestañas, cejas y faciales. Los clientes reservan horas libres, reciben recordatorios y pueden cambiar la cita. {price}/mes."
+      },
+      "title": "Reservas online para centros de uñas y estética",
+      "intro": "Hournook da a los centros de uñas y estética una página de reservas donde el cliente elige un tratamiento, como una manicura semipermanente, un lifting de pestañas o un facial, y reserva una hora libre. El centro recibe la reserva en su agenda y Hournook envía por email la confirmación y los recordatorios.",
+      "s1": {
+        "title": "Tratamientos agrupados como los vendes",
+        "text": "Agrupa los servicios en categorías como uñas, pestañas y cejas o faciales, cada uno con su duración y precio. Al registrarte, Hournook sugiere servicios habituales para tu tipo de negocio, y puedes cambiarlos todos."
+      },
+      "s2": {
+        "title": "Tiempo para limpiar entre clientes",
+        "text": "Añade unos minutos antes o después de un tratamiento. Hournook mantiene ese tiempo libre, para que el siguiente cliente no reserve en los minutos que necesitas para preparar tu puesto."
+      },
+      "s3": {
+        "title": "Conoce a tus clientes",
+        "text": "Cada reserva completa tu lista de clientes con datos de contacto e historial de visitas. Añade notas privadas, por ejemplo sobre alergias o la forma de uña preferida, que solo ve tu equipo."
+      },
+      "q1": {
+        "q": "¿Puede un centro de uñas evitar reservas de última hora con Hournook?",
+        "a": "Sí. Fijas la antelación mínima de una reserva, por ejemplo dos horas, y con cuánta antelación se puede reservar. También decides hasta cuándo el cliente puede cancelar o cambiar la cita por su cuenta."
+      },
+      "q2": {
+        "q": "¿Puede un centro de estética añadir la página de reservas de Hournook a su propia web?",
+        "a": "Sí. Además de compartir el enlace, puedes añadir el widget de reservas a una web existente, para que los clientes reserven sin salir de ella."
+      }
+    },
+    "clinics": {
+      "name": "Clínicas y consultas médicas",
+      "meta": {
+        "title": "Citas online para clínicas y consultas médicas",
+        "description": "Tus pacientes reservan consultas online en las horas en que tus médicos están libres. Confirmaciones y recordatorios por email, contrato de encargo de tratamiento RGPD incluido. {price}/mes."
+      },
+      "title": "Citas online para clínicas",
+      "intro": "Hournook permite a clínicas, consultas médicas y dentales recibir citas online. El paciente elige el tipo de visita, como una primera consulta o una revisión, y una hora en que un médico está libre. La cita entra en la agenda de la consulta y el paciente recibe una confirmación por email.",
+      "s1": {
+        "title": "Se respeta la agenda de cada médico",
+        "text": "Define horario, descansos y días libres de cada médico, y los tipos de visita que ofrece cada uno. Los pacientes solo ven horas realmente libres, así que recepción no tiene que deshacer citas duplicadas."
+      },
+      "s2": {
+        "title": "Menos citas perdidas",
+        "text": "Los pacientes reciben recordatorios 24 horas y 2 horas antes de la visita. Si no pueden venir, el enlace del email les permite cambiar o cancelar dentro del plazo que eliges, y la hora vuelve a quedar libre."
+      },
+      "s3": {
+        "title": "Datos tratados con cuidado",
+        "text": "Cada negocio en Hournook está separado, las conexiones van cifradas y cada cuenta incluye un contrato de encargo de tratamiento según el RGPD. Hournook es una herramienta de reservas y no una historia clínica, por eso no pide a los pacientes datos de salud."
+      },
+      "q1": {
+        "q": "¿Es Hournook adecuado para citas médicas según el RGPD?",
+        "a": "Hournook incluye un contrato de encargo de tratamiento RGPD en cada cuenta y solo recoge los datos necesarios para una reserva: nombre, email y teléfono. No está pensado para guardar historias clínicas, así que la información clínica debe quedarse en tu sistema médico."
+      },
+      "q2": {
+        "q": "¿Pueden los pacientes reservar con un médico concreto en Hournook?",
+        "a": "Sí. Cada médico tiene su horario y sus tipos de visita, y el paciente elige médico o la primera hora libre con cualquiera que ofrezca esa visita."
+      }
+    },
+    "physiotherapists": {
+      "name": "Fisioterapeutas",
+      "meta": {
+        "title": "Software de reservas online para fisioterapeutas",
+        "description": "Tus pacientes reservan valoraciones y sesiones online, con recordatorios que reducen las ausencias. Una agenda para todo el equipo. {price}/mes, {days} días de prueba gratis."
+      },
+      "title": "Reservas online para fisioterapeutas",
+      "intro": "Hournook da a un centro de fisioterapia una página de reservas para valoraciones y sesiones. El paciente reserva una hora libre desde el móvil, la sesión entra en la agenda del centro y Hournook envía la confirmación y los recordatorios por email, para que el fisioterapeuta se centre en el tratamiento.",
+      "s1": {
+        "title": "Sesiones de distinta duración",
+        "text": "Una primera valoración suele durar más que una sesión de seguimiento. Da a cada tipo de sesión su duración y precio, y añade tiempo después para notas, así la agenda sigue siendo realista."
+      },
+      "s2": {
+        "title": "El paciente reserva su próxima sesión",
+        "text": "Los pacientes que vuelven a menudo reservan la siguiente sesión desde el mismo enlace cuando les va bien, en lugar de llamar durante las horas de tratamiento."
+      },
+      "s3": {
+        "title": "Mira cómo va la semana",
+        "text": "Los informes muestran cuántas sesiones se reservaron, cuántos pacientes no vinieron y qué días tienen más movimiento, para planificar horarios y personal."
+      },
+      "q1": {
+        "q": "¿Puede un centro de fisioterapia con varios fisioterapeutas usar Hournook?",
+        "a": "Sí. Un solo plan cubre a todo el equipo. Cada fisioterapeuta tiene su horario y sus tipos de sesión, y todas las citas aparecen en una agenda compartida."
+      },
+      "q2": {
+        "q": "¿Envía Hournook recordatorios de cita a los pacientes de fisioterapia?",
+        "a": "Sí. Hournook envía un email de confirmación justo después de reservar y recordatorios 24 horas y 2 horas antes de la sesión."
+      }
+    },
+    "personal-trainers": {
+      "name": "Entrenadores personales y estudios",
+      "meta": {
+        "title": "Software de reservas online para entrenadores personales",
+        "description": "Una página de reservas para entrenamiento personal, valoraciones y sesiones en pareja. Los clientes reservan horas libres y reciben recordatorios. Un plan para todo el estudio, {price}/mes."
+      },
+      "title": "Reservas online para entrenadores personales y estudios",
+      "intro": "Hournook permite a entrenadores personales y pequeños estudios de entrenamiento recibir reservas desde un enlace. El cliente elige un tipo de sesión, como entrenamiento personal o una valoración física, y una hora libre. La sesión entra en la agenda del entrenador y el cliente recibe una confirmación por email.",
+      "s1": {
+        "title": "Tus horas, tus reglas",
+        "text": "Fija las horas en que entrenas, los descansos y los días libres, cuánta antelación necesitas y con cuánto tiempo pueden reservar los clientes. Hournook solo muestra las horas que encajan."
+      },
+      "s2": {
+        "title": "Un estudio con varios entrenadores",
+        "text": "Cada entrenador tiene su propia agenda y sus tipos de sesión. El cliente reserva con su entrenador favorito y el estudio ve todas las sesiones en una agenda."
+      },
+      "s3": {
+        "title": "Menos mensajes, menos ausencias",
+        "text": "Los clientes reservan, cambian y cancelan desde el móvil dentro de tus reglas, y antes de cada sesión sale un recordatorio. Pasas menos tiempo contestando mensajes entre entrenamientos."
+      },
+      "q1": {
+        "q": "¿Puede un entrenador personal compartir su enlace de reservas de Hournook en Instagram?",
+        "a": "Sí. Tu página de reservas tiene un enlace que puedes poner en la bio de Instagram, enviar por WhatsApp o imprimir como código QR para el gimnasio."
+      },
+      "q2": {
+        "q": "¿Cobra Hournook a los entrenadores personales por reserva?",
+        "a": "No. El plan cuesta {price} al mes e incluye reservas ilimitadas, todo el equipo y todas las funciones. Hournook nunca se queda con una parte de lo que cobras."
+      }
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos de Hournook",
+    "industries": "Pour qui",
+    "breadcrumb": "Fil d’Ariane"
+  },
+  "about": {
+    "meta": {
+      "title": "À propos de Hournook, un produit de DevTaskHub",
+      "description": "Hournook est un logiciel de réservation en ligne conçu et exploité par DevTaskHub, une société de développement logiciel à Thessalonique, en Grèce. Ce que fait le produit et comment nous joindre."
+    },
+    "kicker": "À propos",
+    "title": "Qui fait Hournook",
+    "intro": "Hournook est un logiciel de réservation en ligne pour les entreprises qui travaillent sur rendez-vous. C’est un produit de DevTaskHub, une société de développement logiciel basée à Thessalonique, en Grèce, qui le développe, l’héberge et en assure le support.",
+    "product": {
+      "title": "Ce que fait Hournook",
+      "text": "Chaque entreprise dispose de sa propre page de réservation avec ses prestations, ses prix et ses créneaux libres. Les clients réservent depuis leur téléphone sans application ni compte, et le rendez-vous arrive directement dans l’agenda de l’entreprise. Hournook envoie l’email de confirmation et des rappels 24 heures et 2 heures avant. Les clients peuvent déplacer ou annuler dans les limites fixées par l’entreprise. L’équipe partage un agenda, et le gérant consulte des rapports et peut exporter clients et rendez-vous à tout moment. Le prix est de {price} par mois, avec un essai gratuit de {days} jours sans carte."
+    },
+    "company": {
+      "title": "La société derrière le produit",
+      "text": "DevTaskHub est une société de développement logiciel. Elle crée des sites et des applications pour d’autres entreprises et développe aussi ses propres produits, dont Hournook. Les informations légales sur la société figurent dans les <link>mentions légales</link>."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "Pour toute question sur Hournook, écrivez à <mail>{email}</mail>. Nous répondons en anglais ou en grec sous deux jours ouvrés."
+    },
+    "social": {
+      "title": "DevTaskHub en ligne",
+      "website": "Site web",
+      "instagram": "Instagram",
+      "tiktok": "TikTok"
+    }
+  },
+  "industry": {
+    "kicker": "Pour qui",
+    "cta": "Créer ma page de réservation",
+    "pricing": "Voir le tarif",
+    "how": "Comment Hournook vous aide",
+    "faq": "Questions",
+    "others": "Hournook pour d’autres activités"
+  },
+  "industries": {
+    "hair-salons": {
+      "name": "Salons de coiffure",
+      "meta": {
+        "title": "Logiciel de réservation en ligne pour salons de coiffure",
+        "description": "Une page de réservation pour votre salon : vos clients choisissent une prestation, un coiffeur et un créneau libre, puis reçoivent des rappels par email. {price}/mois, essai gratuit de {days} jours."
+      },
+      "title": "Réservation en ligne pour salons de coiffure",
+      "intro": "Hournook donne à chaque salon de coiffure sa propre page de réservation. Le client choisit une prestation, comme une coupe ou une couleur, choisit un coiffeur s’il le souhaite et réserve un créneau réellement libre. Le rendez-vous apparaît dans l’agenda du salon et Hournook envoie les emails de confirmation et de rappel.",
+      "s1": {
+        "title": "Chaque prestation a sa durée",
+        "text": "Une couleur prend plus de temps qu’un brushing. Chaque prestation a sa propre durée et son prix, avec si besoin un temps avant ou après pour préparer ou nettoyer, afin que les créneaux proposés laissent déjà de la marge."
+      },
+      "s2": {
+        "title": "Chaque coiffeur a ses horaires",
+        "text": "Ajoutez votre équipe et indiquez quelles prestations fait chacun et quand il travaille. Le client peut réserver avec un coiffeur précis ou avec la première personne libre, et tous les rendez-vous s’affichent côte à côte dans un agenda."
+      },
+      "s3": {
+        "title": "Moins de fauteuils vides",
+        "text": "Les rappels partent 24 heures et 2 heures avant le rendez-vous. Un client empêché déplace ou annule depuis le lien de son email, dans le délai que vous fixez, et le créneau se libère pour quelqu’un d’autre."
+      },
+      "q1": {
+        "q": "Les clients peuvent-ils réserver avec un coiffeur précis dans un salon qui utilise Hournook ?",
+        "a": "Oui. Le client choisit un coiffeur ou laisse Hournook afficher les créneaux de toute personne de l’équipe qui fait cette prestation. Chaque coiffeur a ses propres horaires et prestations."
+      },
+      "q2": {
+        "q": "Les clients peuvent-ils payer en ligne un rendez-vous de coiffure avec Hournook ?",
+        "a": "Hournook ne prend pas de paiements en ligne pour le moment. Les clients paient au salon comme d’habitude, et le prix de chaque prestation figure sur la page de réservation."
+      }
+    },
+    "barbershops": {
+      "name": "Barbiers",
+      "meta": {
+        "title": "Logiciel de réservation en ligne pour barbiers",
+        "description": "Vos clients réservent coupe et barbe avec leur barbier depuis un seul lien. Rappels par email, un agenda partagé, {price}/mois avec {days} jours d’essai gratuit."
+      },
+      "title": "Réservation en ligne pour barbiers",
+      "intro": "Hournook permet à un barbier de prendre les réservations via un lien plutôt que par appels et messages. Le client choisit une coupe, une taille de barbe ou les deux, un barbier et un créneau libre, et le rendez-vous arrive dans l’agenda de la boutique avec un email de confirmation envoyé automatiquement.",
+      "s1": {
+        "title": "Prestations courtes, planning serré",
+        "text": "Fixez une durée pour chaque prestation, d’une taille de barbe rapide à une coupe avec barbe. Hournook ne propose que des créneaux qui tiennent entre les réservations, les pauses et les jours de repos, donc deux clients n’ont jamais le même créneau."
+      },
+      "s2": {
+        "title": "Un seul lien partout",
+        "text": "Mettez votre lien de réservation dans la bio Instagram, sur votre profil Google, dans WhatsApp ou sur un QR code imprimé au comptoir. Les habitués réservent leur prochaine coupe en quelques gestes, de jour comme de nuit."
+      },
+      "s3": {
+        "title": "Tous les barbiers dans un agenda",
+        "text": "Chaque barbier a ses horaires et ses prestations. Le gérant voit toute la boutique dans un agenda, et les rapports montrent les réservations, les absences et les jours les plus chargés."
+      },
+      "q1": {
+        "q": "Les clients d’un barbier ont-ils besoin d’une application pour réserver avec Hournook ?",
+        "a": "Aucune application ni compte n’est nécessaire. Le client ouvre le lien dans son navigateur, choisit une prestation, un barbier et un créneau, puis saisit son nom, son email et son téléphone."
+      },
+      "q2": {
+        "q": "Un barbier qui utilise Hournook peut-il encore accueillir des clients sans rendez-vous ?",
+        "a": "Oui. Hournook ne gère que les rendez-vous réservés. Vous pouvez bloquer du temps dans l’agenda ou ajouter vous-même un rendez-vous pour un client qui passe sans réserver."
+      }
+    },
+    "nail-and-beauty-studios": {
+      "name": "Ongleries et instituts de beauté",
+      "meta": {
+        "title": "Logiciel de réservation en ligne pour ongleries et instituts",
+        "description": "Une page de réservation pour manucures, pédicures, cils, sourcils et soins du visage. Vos clientes réservent des créneaux libres, reçoivent des rappels et peuvent déplacer leur rendez-vous. {price}/mois."
+      },
+      "title": "Réservation en ligne pour ongleries et instituts de beauté",
+      "intro": "Hournook donne aux ongleries et instituts de beauté une page de réservation où la cliente choisit un soin, comme une manucure semi-permanente, un rehaussement de cils ou un soin du visage, et réserve un créneau libre. L’institut reçoit le rendez-vous dans son agenda et Hournook envoie la confirmation et les rappels par email.",
+      "s1": {
+        "title": "Des soins classés comme vous les vendez",
+        "text": "Classez vos prestations par catégories comme ongles, cils et sourcils ou visage, chacune avec sa durée et son prix. À l’inscription, Hournook propose des prestations courantes pour votre activité, et vous pouvez toutes les modifier."
+      },
+      "s2": {
+        "title": "Du temps pour nettoyer entre deux clientes",
+        "text": "Ajoutez quelques minutes avant ou après un soin. Hournook garde ce temps libre, pour que la cliente suivante ne réserve pas pendant les minutes où vous préparez votre poste."
+      },
+      "s3": {
+        "title": "Connaître vos clientes",
+        "text": "Chaque réservation enrichit votre fichier clients avec les coordonnées et l’historique des visites. Ajoutez des notes privées, par exemple sur les allergies ou la forme préférée, visibles seulement par votre équipe."
+      },
+      "q1": {
+        "q": "Une onglerie peut-elle éviter les réservations de dernière minute avec Hournook ?",
+        "a": "Oui. Vous fixez le délai minimum avant une réservation, par exemple deux heures, et jusqu’à quand on peut réserver à l’avance. Vous décidez aussi jusqu’à quand la cliente peut annuler ou déplacer elle-même son rendez-vous."
+      },
+      "q2": {
+        "q": "Un institut de beauté peut-il intégrer la page de réservation Hournook à son propre site ?",
+        "a": "Oui. En plus du lien, vous pouvez ajouter le widget de réservation à un site existant, pour que les clients réservent sans le quitter."
+      }
+    },
+    "clinics": {
+      "name": "Cliniques et cabinets médicaux",
+      "meta": {
+        "title": "Prise de rendez-vous en ligne pour cliniques et cabinets",
+        "description": "Vos patients réservent leurs consultations en ligne aux heures où vos médecins sont libres. Confirmations et rappels par email, accord de traitement des données RGPD inclus. {price}/mois."
+      },
+      "title": "Prise de rendez-vous en ligne pour cliniques",
+      "intro": "Hournook permet aux cliniques, cabinets médicaux et dentaires de prendre des rendez-vous en ligne. Le patient choisit un type de visite, comme une première consultation ou un suivi, et un horaire où un médecin est libre. Le rendez-vous arrive dans l’agenda du cabinet et le patient reçoit une confirmation par email.",
+      "s1": {
+        "title": "Le planning de chaque médecin respecté",
+        "text": "Définissez horaires, pauses et jours de repos pour chaque médecin, ainsi que les types de visite proposés. Les patients ne voient que des créneaux réellement libres, et l’accueil n’a plus à démêler des doubles réservations."
+      },
+      "s2": {
+        "title": "Moins de rendez-vous manqués",
+        "text": "Les patients reçoivent des rappels 24 heures et 2 heures avant la visite. S’ils ne peuvent pas venir, le lien de l’email leur permet de déplacer ou d’annuler dans le délai choisi, et le créneau se libère."
+      },
+      "s3": {
+        "title": "Des données traitées avec soin",
+        "text": "Chaque entreprise est séparée dans Hournook, les connexions sont chiffrées et chaque compte inclut un accord de traitement des données conforme au RGPD. Hournook est un outil de réservation, pas un dossier médical, il ne demande donc aucune information de santé aux patients."
+      },
+      "q1": {
+        "q": "Hournook convient-il à la prise de rendez-vous médicaux au regard du RGPD ?",
+        "a": "Hournook inclut un accord de traitement des données RGPD dans chaque compte et ne collecte que ce qu’il faut pour une réservation : nom, email et téléphone. Il n’est pas conçu pour stocker des dossiers médicaux, gardez donc les informations cliniques dans votre logiciel médical."
+      },
+      "q2": {
+        "q": "Les patients peuvent-ils réserver avec un médecin précis sur Hournook ?",
+        "a": "Oui. Chaque médecin a ses horaires et ses types de visite, et le patient choisit un médecin ou le premier créneau libre avec quiconque propose cette visite."
+      }
+    },
+    "physiotherapists": {
+      "name": "Kinésithérapeutes",
+      "meta": {
+        "title": "Logiciel de réservation en ligne pour kinésithérapeutes",
+        "description": "Vos patients réservent bilans et séances en ligne, avec des rappels qui réduisent les absences. Un agenda pour toute l’équipe. {price}/mois, essai gratuit de {days} jours."
+      },
+      "title": "Réservation en ligne pour kinésithérapeutes",
+      "intro": "Hournook donne à un cabinet de kinésithérapie une page de réservation pour les bilans et les séances. Le patient réserve un créneau libre depuis son téléphone, la séance arrive dans l’agenda du cabinet et Hournook envoie la confirmation et les rappels par email, pour que le praticien se concentre sur le soin.",
+      "s1": {
+        "title": "Des séances de durées différentes",
+        "text": "Un premier bilan dure souvent plus longtemps qu’une séance de suivi. Donnez à chaque type de séance sa durée et son prix, et ajoutez du temps après pour vos notes, afin que le planning reste réaliste."
+      },
+      "s2": {
+        "title": "Le patient réserve sa prochaine séance",
+        "text": "Les patients qui reviennent souvent réservent leur séance suivante depuis le même lien quand cela leur convient, au lieu d’appeler pendant les heures de soin."
+      },
+      "s3": {
+        "title": "Voir comment se passe la semaine",
+        "text": "Les rapports montrent combien de séances ont été réservées, combien de patients ne sont pas venus et quels jours sont les plus chargés, pour organiser horaires et équipe."
+      },
+      "q1": {
+        "q": "Un cabinet de kinésithérapie avec plusieurs praticiens peut-il utiliser Hournook ?",
+        "a": "Oui. Un seul abonnement couvre toute l’équipe. Chaque praticien a ses horaires et ses types de séance, et tous les rendez-vous apparaissent dans un agenda partagé."
+      },
+      "q2": {
+        "q": "Hournook envoie-t-il des rappels de rendez-vous aux patients en kinésithérapie ?",
+        "a": "Oui. Hournook envoie un email de confirmation juste après la réservation et des rappels 24 heures et 2 heures avant la séance."
+      }
+    },
+    "personal-trainers": {
+      "name": "Coachs sportifs et studios",
+      "meta": {
+        "title": "Logiciel de réservation en ligne pour coachs sportifs",
+        "description": "Une page de réservation pour le coaching individuel, les bilans et les séances en duo. Vos clients réservent des créneaux libres et reçoivent des rappels. Un abonnement pour tout le studio, {price}/mois."
+      },
+      "title": "Réservation en ligne pour coachs sportifs et studios",
+      "intro": "Hournook permet aux coachs sportifs et aux petits studios de prendre les réservations de séances via un lien. Le client choisit un type de séance, comme un coaching individuel ou un bilan forme, et un créneau libre. La séance arrive dans l’agenda du coach et le client reçoit une confirmation par email.",
+      "s1": {
+        "title": "Vos horaires, vos règles",
+        "text": "Fixez vos heures d’entraînement, vos pauses et jours de repos, le délai dont vous avez besoin et jusqu’à quand on peut réserver à l’avance. Hournook n’affiche que les créneaux qui conviennent."
+      },
+      "s2": {
+        "title": "Un studio avec plusieurs coachs",
+        "text": "Chaque coach a son planning et ses types de séance. Le client réserve avec son coach préféré et le studio voit toutes les séances dans un agenda."
+      },
+      "s3": {
+        "title": "Moins de messages, moins d’absences",
+        "text": "Les clients réservent, déplacent et annulent depuis leur téléphone selon vos règles, et un rappel part avant chaque séance. Vous passez moins de temps à répondre aux messages entre deux entraînements."
+      },
+      "q1": {
+        "q": "Un coach sportif peut-il partager son lien de réservation Hournook sur Instagram ?",
+        "a": "Oui. Votre page de réservation a un lien que vous pouvez mettre dans votre bio Instagram, envoyer sur WhatsApp ou imprimer en QR code pour la salle."
+      },
+      "q2": {
+        "q": "Hournook facture-t-il les coachs sportifs à la réservation ?",
+        "a": "Non. L’abonnement coûte {price} par mois et comprend les réservations illimitées, toute l’équipe et toutes les fonctions. Hournook ne prend jamais de part sur ce que vous facturez."
+      }
+    }
+  }
+}

@@ -269,7 +269,7 @@
     "items": {
       "website": {
         "q": "Do I need a website?",
-        "a": "No. Your booking page is your website for bookings: a link like hournook.com/your-business that you can share on Instagram, Facebook, Google, WhatsApp or by text. If you already have a website, you can add the booking widget to it."
+        "a": "You do not need a website to use Hournook. Your booking page is your website for bookings: a link like hournook.com/your-business that you can share on Instagram, Facebook, Google, WhatsApp or by text. If you already have a website, you can add the booking widget to it."
       },
       "clients": {
         "q": "How do my clients book?",
@@ -281,7 +281,7 @@
       },
       "fees": {
         "q": "Are there fees per booking or per team member?",
-        "a": "No. {price}/month per business includes unlimited bookings, your whole team and every feature. We never take a cut of what you charge."
+        "a": "Hournook charges no fees per booking or per team member. {price}/month per business includes unlimited bookings, your whole team and every feature. We never take a cut of what you charge."
       },
       "cancel": {
         "q": "Can clients cancel or move their appointment?",
@@ -289,11 +289,11 @@
       },
       "pay": {
         "q": "Can clients pay online?",
-        "a": "Not at the moment. Clients pay you the way they do today, at the appointment. Hournook shows you the value of your completed appointments."
+        "a": "Hournook does not take online payments at the moment. Clients pay you the way they do today, at the appointment. Hournook shows you the value of your completed appointments."
       },
       "gdpr": {
         "q": "Is my clients’ data safe and GDPR compliant?",
-        "a": "Yes. Data is encrypted in transit, each business is fully separated, and a GDPR data processing agreement is included for every account. You can export or erase a client’s data at any time."
+        "a": "Hournook keeps client data safe and supports GDPR compliance. Data is encrypted in transit, each business is fully separated, and a GDPR data processing agreement is included for every account. You can export or erase a client’s data at any time."
       },
       "setup": {
         "q": "I’m not good with technology. Is it hard to set up?",
