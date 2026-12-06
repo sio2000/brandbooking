@@ -1,0 +1,38 @@
+# Hournook
+
+> Hournook is online booking software for businesses that work by appointment, such as hair salons, barbershops, nail and beauty studios, clinics, physiotherapists and personal trainers. It is a product of DevTaskHub, a software development company in Thessaloniki, Greece.
+
+Key facts:
+
+- Each business gets its own booking page at hournook.com/{business}, which it can share on Instagram, Google, WhatsApp or as a QR code, or embed on its own website.
+- Clients book a service and a free time without an app or an account. Only times that are really free are shown, around opening hours, breaks, days off and other bookings.
+- Hournook emails a confirmation right after booking and reminders 24 hours and 2 hours before the appointment. Clients can reschedule or cancel from that email within the limits the business sets.
+- Teams share one calendar; each staff member has their own hours and services.
+- Reports show bookings, no-shows, busiest days and where clients come from. Clients and appointments can be exported to a spreadsheet at any time.
+- One plan for the whole business: EUR 10 per month, VAT included, with unlimited bookings and team members and no per-booking fees. 14-day free trial without a card.
+- Online payment by clients is not available at the moment; clients pay the business directly.
+- The site is available in 15 languages. Support by email at devtaskhub@devtaskhub.com, in English or Greek.
+- A GDPR data processing agreement is included with every account.
+
+## Pages
+
+- [Home](https://www.hournook.com/): what Hournook does, how it works, FAQ
+- [Pricing](https://www.hournook.com/pricing): the plan and billing questions
+- [About](https://www.hournook.com/about): who makes Hournook and how to contact us
+- [Support](https://www.hournook.com/support): getting started, sharing the booking page, billing
+
+## Who it is for
+
+- [Hair salons](https://www.hournook.com/for/hair-salons)
+- [Barbershops](https://www.hournook.com/for/barbershops)
+- [Nail and beauty studios](https://www.hournook.com/for/nail-and-beauty-studios)
+- [Clinics and medical practices](https://www.hournook.com/for/clinics)
+- [Physiotherapists](https://www.hournook.com/for/physiotherapists)
+- [Personal trainers and studios](https://www.hournook.com/for/personal-trainers)
+
+## Legal
+
+- [Terms of service](https://www.hournook.com/terms)
+- [Privacy policy](https://www.hournook.com/privacy)
+- [Data processing agreement](https://www.hournook.com/dpa)
+- [Legal notice](https://www.hournook.com/legal)
