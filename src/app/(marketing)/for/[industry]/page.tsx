@@ -118,7 +118,7 @@ export default async function IndustryPage({ params }: PageProps<'/for/[industry
         className="border-y border-border bg-surface-2/40 py-14 sm:py-20"
       >
         <Container>
-          <h2 id="industry-how" className="text-h2">
+          <h2 id="industry-how" className="text-h3">
             {t('industry.how')}
           </h2>
           <ul className="mt-8 grid gap-4 md:grid-cols-3">
@@ -138,7 +138,7 @@ export default async function IndustryPage({ params }: PageProps<'/for/[industry
 
       <section aria-labelledby="industry-faq" className="py-14 sm:py-20">
         <Container className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
-          <h2 id="industry-faq" className="text-h2">
+          <h2 id="industry-faq" className="text-h3">
             {t('industry.faq')}
           </h2>
           <Faq items={faq} />
